@@ -1,407 +1,407 @@
 player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_id,team_name,team_short_name,element_type,position,status,news,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,attacking_bonus,defending_bonus,winning_goals,key_passes,clearances_blocks_interceptions,total_points,now_cost,selected_by_percent
-1,111782,Robin,Olsen,Olsen,,1,993,Malmö FF,MFF,1,GK,a,,1980,0,0,10,19,0,0,0,2,0,65,0,0,0,2,194,114,61,3.3
+1,111782,Robin,Olsen,Olsen,,1,993,Malmö FF,MFF,1,GK,a,,2070,0,0,10,20,0,0,0,2,0,73,0,0,0,2,206,120,61,4.0
 2,52251,Johan,Dahlin,Dahlin,,1,993,Malmö FF,MFF,1,GK,a,,540,0,0,1,14,0,0,0,0,0,21,0,0,0,0,41,17,53,1.2
 3,177189,Ricardo,Friedrich,Friedrich,,1,993,Malmö FF,MFF,1,GK,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.2
-4,501260,Gabriel,Busanello,Busanello,,1,993,Malmö FF,MFF,2,DEF,a,,1796,1,0,9,23,0,0,0,5,0,0,10,18,0,30,239,100,73,3.5
+4,501260,Gabriel,Busanello,Busanello,,1,993,Malmö FF,MFF,2,DEF,a,,1886,1,0,9,24,0,0,0,5,0,0,11,18,0,33,248,103,73,4.5
 5,61810,Pontus,Jansson,Jansson,,1,993,Malmö FF,MFF,2,DEF,i,Skadad.,270,1,0,1,2,0,0,0,1,0,0,0,3,0,0,32,18,62,1.8
-6,68659,Jens,Stryger Larsen,Stryger Larsen,,1,993,Malmö FF,MFF,2,DEF,a,,2211,1,4,11,27,1,0,0,5,0,0,6,6,0,25,175,109,62,12.1
-7,651850,Bleon,Kurtulus,Kurtulus,,1,993,Malmö FF,MFF,2,DEF,a,,524,1,0,1,8,0,0,0,3,0,0,0,2,0,1,68,29,57,2.6
+6,68659,Jens,Stryger Larsen,Stryger Larsen,,1,993,Malmö FF,MFF,2,DEF,a,,2252,1,4,11,28,1,0,0,5,1,0,7,6,0,27,178,108,63,13.3
+7,651850,Bleon,Kurtulus,Kurtulus,,1,993,Malmö FF,MFF,2,DEF,a,,614,1,0,1,9,0,0,0,3,0,0,0,3,0,1,81,32,57,2.7
 8,509041,Johan,Karlsson,Karlsson,,1,993,Malmö FF,MFF,2,DEF,u,Har lämnat klubben.,294,0,0,0,8,0,0,0,0,0,0,1,0,0,3,28,11,58,1.2
 9,204812,Colin,Rösler,Rösler,,1,993,Malmö FF,MFF,2,DEF,u,Har lämnat klubben.,849,0,1,3,19,0,0,0,0,0,0,0,4,0,3,78,31,58,3.5
 10,493370,Andrej,Djuric,Djuric,,1,993,Malmö FF,MFF,2,DEF,s,"Avstängd GW28, 29 & 30.",1779,1,0,9,27,0,0,0,6,1,0,0,15,1,1,218,79,59,1.6
-11,198501,Sead,Haksabanovic,Haksabanovic,,1,993,Malmö FF,MFF,3,MID,a,,2253,5,8,10,33,0,0,0,5,0,0,16,2,1,51,151,125,97,7.2
+11,198501,Sead,Haksabanovic,Haksabanovic,,1,993,Malmö FF,MFF,3,MID,a,,2298,5,8,10,33,0,0,0,5,0,0,16,2,1,52,155,126,97,7.7
 12,420618,Arnór,Sigurdsson,Sigurdsson,,1,993,Malmö FF,MFF,3,MID,u,Har lämnat klubben.,105,0,0,0,2,0,0,0,0,0,0,0,0,0,1,10,5,93,0.2
-13,76466,Anders,Christiansen,Christiansen,,1,993,Malmö FF,MFF,3,MID,a,,239,0,0,0,2,0,0,0,2,0,0,1,0,0,4,16,9,86,0.5
+13,76466,Anders,Christiansen,Christiansen,,1,993,Malmö FF,MFF,3,MID,a,,244,0,0,0,2,0,0,0,2,0,0,1,0,0,4,16,10,86,0.5
 14,504774,Taha,Ali,Ali,,1,993,Malmö FF,MFF,3,MID,u,Har lämnat klubben.,449,1,1,2,6,0,0,0,1,0,0,4,1,0,10,41,25,88,2.4
-15,533632,Otto,Rosengren,Rosengren,,1,993,Malmö FF,MFF,3,MID,a,,2236,3,7,9,31,0,0,0,7,0,0,22,10,2,64,229,123,75,7.1
-16,660588,Jovan,Milosavljevic,Milosavljevic,,1,993,Malmö FF,MFF,3,MID,a,,618,2,0,3,5,0,0,0,1,0,0,0,0,1,5,44,32,72,0.3
+15,533632,Otto,Rosengren,Rosengren,,1,993,Malmö FF,MFF,3,MID,a,,2326,3,7,9,32,0,0,0,7,0,0,23,11,2,66,242,127,75,7.3
+16,660588,Jovan,Milosavljevic,Milosavljevic,,1,993,Malmö FF,MFF,3,MID,a,,702,2,0,3,6,0,0,0,1,0,0,0,0,1,6,50,34,72,0.4
 17,172819,Stefano,Vecchia,Vecchia,,1,993,Malmö FF,MFF,3,MID,u,Har lämnat klubben.,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,68,0.6
 18,650700,Kenan,Busuladzic,Busuladzic,,1,993,Malmö FF,MFF,3,MID,i,Skadad.,1019,2,2,4,18,0,0,0,6,0,0,2,5,0,10,107,48,52,0.3
 19,184986,Yanis,Karabelyov,Karabelyov,,1,993,Malmö FF,MFF,3,MID,a,,269,0,0,1,6,0,0,0,1,0,0,0,1,0,0,37,9,51,0.2
-20,716514,Theodor,Lundbergh,Lundbergh,,1,993,Malmö FF,MFF,3,MID,a,,1415,0,4,8,19,0,0,0,5,0,0,4,5,0,21,161,64,50,0.3
-21,624779,Adrian,Skogmar,Skogmar,,1,993,Malmö FF,MFF,3,MID,s,Avstängd GW30.,2132,4,0,11,28,0,0,0,4,0,0,11,5,0,30,188,94,49,2.6
+20,716514,Theodor,Lundbergh,Lundbergh,,1,993,Malmö FF,MFF,3,MID,a,,1487,0,4,8,20,0,0,0,5,0,0,4,7,0,22,177,68,50,0.3
+21,624779,Adrian,Skogmar,Skogmar,,1,993,Malmö FF,MFF,3,MID,s,Avstängd GW30.,2132,4,0,11,28,0,0,0,4,0,0,11,5,0,30,188,94,49,2.3
 22,223095,Erik,Botheim,Botheim,,1,993,Malmö FF,MFF,4,FWD,u,Har lämnat klubben.,1513,10,3,5,29,0,0,1,0,0,0,4,0,3,16,52,100,100,5.7
-23,499362,Daníel,Gudjohnsen,Gudjohnsen,,1,993,Malmö FF,MFF,4,FWD,a,,696,1,2,2,9,0,0,0,2,0,0,1,0,0,8,41,35,72,1.5
+23,499362,Daníel,Gudjohnsen,Gudjohnsen,,1,993,Malmö FF,MFF,4,FWD,a,,722,1,2,2,9,0,0,0,2,0,0,1,0,0,9,47,36,72,1.5
 24,517998,Emmanuel,Ekong,Ekong,,1,993,Malmö FF,MFF,4,FWD,a,,96,0,0,0,1,0,0,0,1,0,0,0,0,0,0,10,6,74,0.3
-25,120151,Warner,Hahn,Hahn,,2,1987,Hammarby,HAM,1,GK,a,,2520,0,1,11,24,0,0,0,1,0,60,0,0,0,1,222,130,60,26.0
+25,120151,Warner,Hahn,Hahn,,2,1987,Hammarby,HAM,1,GK,a,,2610,0,1,11,25,0,0,0,1,0,64,0,0,0,1,235,134,60,25.6
 26,501589,Felix,Jakobsson,Jakobsson,,2,1987,Hammarby,HAM,1,GK,a,,90,0,0,1,0,0,0,0,0,0,0,0,0,0,0,11,7,54,0.6
 27,658067,Elton,Fischerström,Fischerström,,2,1987,Hammarby,HAM,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.1
-28,538153,Noah,Persson,Persson,,2,1987,Hammarby,HAM,2,DEF,a,,1962,3,3,10,18,0,0,0,4,0,0,5,3,1,25,169,120,74,2.9
-29,565490,Victor,Eriksson,Eriksson,,2,1987,Hammarby,HAM,2,DEF,a,,1605,2,0,5,18,0,0,0,6,0,0,0,13,1,3,198,76,63,16.3
-30,652944,Hampus,Skoglund,Skoglund,,2,1987,Hammarby,HAM,2,DEF,a,,2464,0,4,12,22,0,0,0,3,1,0,10,17,0,36,289,133,69,17.7
-31,449396,Frederik,Winther,Winther,,2,1987,Hammarby,HAM,2,DEF,a,,2497,2,0,11,23,0,0,0,1,0,0,6,22,0,20,322,135,68,24.7
-32,482192,Ibrahima,Fofana,Fofana,,2,1987,Hammarby,HAM,2,DEF,a,,1644,1,1,9,13,0,0,0,1,1,0,2,14,0,7,210,95,53,2.3
-33,720724,Oscar,Steinke Brånby,Steinke Brånby,,2,1987,Hammarby,HAM,2,DEF,a,,292,0,0,1,2,0,0,0,0,0,0,0,0,0,4,35,23,53,0.1
+28,538153,Noah,Persson,Persson,,2,1987,Hammarby,HAM,2,DEF,a,,2033,3,3,10,19,0,0,0,4,0,0,5,3,1,25,172,122,74,3.0
+29,565490,Victor,Eriksson,Eriksson,,2,1987,Hammarby,HAM,2,DEF,a,,1606,2,0,5,18,0,0,0,6,0,0,0,13,1,3,198,77,63,16.2
+30,652944,Hampus,Skoglund,Skoglund,,2,1987,Hammarby,HAM,2,DEF,a,,2554,0,4,12,23,0,0,0,3,1,0,11,17,0,38,298,136,69,17.5
+31,449396,Frederik,Winther,Winther,,2,1987,Hammarby,HAM,2,DEF,a,,2587,2,0,11,24,0,0,0,1,0,0,7,22,0,22,331,138,68,24.2
+32,482192,Ibrahima,Fofana,Fofana,,2,1987,Hammarby,HAM,2,DEF,a,,1732,1,1,9,14,0,0,0,1,1,0,2,14,0,7,217,97,53,2.3
+33,720724,Oscar,Steinke Brånby,Steinke Brånby,,2,1987,Hammarby,HAM,2,DEF,a,,310,0,0,1,2,0,0,0,0,0,0,0,0,0,5,36,24,53,0.1
 34,675118,Björn,Hedlöf,Hedlöf,,2,1987,Hammarby,HAM,2,DEF,a,,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,54,0.1
-35,685443,Jonathan,Karlsson,J. Karlsson,,29,6211,Västerås SK,VSK,2,DEF,a,,1593,1,3,8,17,0,0,0,2,0,0,1,8,0,12,164,94,49,1.2
-36,66449,Nahir,Besara,Besara,,2,1987,Hammarby,HAM,3,MID,a,,1344,5,7,6,15,0,0,0,1,0,0,14,0,2,43,67,106,131,28.4
-37,477664,Victor,Lind,Lind,,2,1987,Hammarby,HAM,3,MID,a,,2277,11,15,13,21,0,0,0,1,0,0,22,4,3,71,203,197,109,32.6
-38,524028,Montader,Madjed,Madjed,,2,1987,Hammarby,HAM,3,MID,a,,2226,9,6,14,17,0,0,0,2,0,0,23,0,4,57,93,157,90,11.6
+35,685443,Jonathan,Karlsson,J. Karlsson,,29,6211,Västerås SK,VSK,2,DEF,a,,1683,1,3,9,17,0,0,0,2,0,0,1,9,0,12,175,101,49,1.1
+36,66449,Nahir,Besara,Besara,,2,1987,Hammarby,HAM,3,MID,a,,1362,5,7,6,15,0,0,0,1,0,0,14,0,2,43,67,107,131,28.4
+37,477664,Victor,Lind,Lind,,2,1987,Hammarby,HAM,3,MID,a,,2367,11,15,13,22,0,0,0,1,0,0,24,4,3,77,205,201,109,32.5
+38,524028,Montader,Madjed,Madjed,,2,1987,Hammarby,HAM,3,MID,a,,2316,9,6,14,18,0,0,0,2,1,0,24,0,4,60,97,157,91,12.7
 39,571315,Obilor,Okeke,Okeke,,21,2352,BP,BP,3,MID,a,,595,1,0,1,11,0,0,0,0,0,0,2,1,0,8,46,30,76,0.1
 40,223814,Oscar,Johansson Schellhas,Johansson Schellhas,,2,1987,Hammarby,HAM,3,MID,a,,1021,1,2,3,15,0,0,0,1,0,0,3,4,0,16,110,52,62,0.2
-41,585165,Frank,Junior Adjei,Junior Adjei,,2,1987,Hammarby,HAM,3,MID,a,,1454,3,3,9,8,0,0,0,4,0,0,15,3,1,42,126,91,58,0.8
-42,208376,Tesfaldet,Tekie,Tekie,,2,1987,Hammarby,HAM,3,MID,a,,1159,1,0,5,12,0,0,0,2,0,0,7,2,0,19,103,51,52,1.6
-43,575860,Markus,Karlsson,M. Karlsson,,2,1987,Hammarby,HAM,3,MID,a,,2607,1,4,12,24,0,0,0,3,0,0,9,16,1,32,277,110,53,9.0
-44,672946,Wilson,Lindberg Uhrström,Lindberg Uhrström,,6,1959,BK Häcken,BKH,3,MID,a,,242,0,0,2,2,0,0,0,0,0,0,0,0,0,3,25,18,47,0.1
+41,585165,Frank,Junior Adjei,Junior Adjei,,2,1987,Hammarby,HAM,3,MID,a,,1525,3,3,9,9,0,0,0,5,0,0,16,3,1,45,134,93,58,0.7
+42,208376,Tesfaldet,Tekie,Tekie,,2,1987,Hammarby,HAM,3,MID,a,,1243,1,0,5,13,0,0,0,2,0,0,8,2,0,22,112,54,52,1.6
+43,575860,Markus,Karlsson,M. Karlsson,,2,1987,Hammarby,HAM,3,MID,a,,2697,1,4,12,25,0,0,0,3,0,0,9,16,1,32,278,112,53,8.8
+44,672946,Wilson,Lindberg Uhrström,Lindberg Uhrström,,6,1959,BK Häcken,BKH,3,MID,a,,268,0,0,2,2,0,0,0,0,0,0,0,0,0,3,26,19,47,0.1
 45,728678,Sourou,Koné,Koné,,2,1987,Hammarby,HAM,3,MID,d,Tillbaka i träning.,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,48,0.1
-46,479386,Dennis,Collander,Collander,,30,670,GAIS,GAIS,3,MID,a,,372,0,3,2,2,0,0,0,1,0,0,1,0,0,5,33,25,45,0.1
-47,504869,Paulos,Abraham,Abraham,,2,1987,Hammarby,HAM,4,FWD,a,,2284,18,8,14,21,0,0,1,1,0,0,16,1,5,45,111,189,108,43.4
+46,479386,Dennis,Collander,Collander,,30,670,GAIS,GAIS,3,MID,a,,431,0,3,2,2,0,0,0,1,0,0,1,0,0,5,40,26,45,0.1
+47,504869,Paulos,Abraham,Abraham,,2,1987,Hammarby,HAM,4,FWD,a,,2374,18,8,14,22,0,0,1,1,0,0,16,1,5,46,115,191,108,44.7
 48,611698,Elohim,Kaboré,Kaboré,,2,1987,Hammarby,HAM,4,FWD,u,Utlånad till SK Beveren.,194,0,0,0,2,0,0,0,1,0,0,0,0,0,3,5,9,78,2.9
-49,516901,Nikola,Vasic,Vasic,,30,670,GAIS,GAIS,4,FWD,a,,863,7,2,6,6,0,0,0,1,0,0,2,0,1,11,46,73,75,3.0
-50,548928,David,Celic,Celic,,3,3056,IK Sirius,IKS,1,GK,a,,2610,0,0,10,35,0,0,0,2,0,75,0,0,0,0,281,119,53,9.2
+49,516901,Nikola,Vasic,Vasic,,30,670,GAIS,GAIS,4,FWD,a,,893,7,2,6,7,0,0,0,1,0,0,2,0,1,12,47,74,75,2.9
+50,548928,David,Celic,Celic,,3,3056,IK Sirius,IKS,1,GK,a,,2700,0,0,11,35,0,0,0,2,0,76,0,0,0,0,289,126,53,9.3
 51,531041,Ismael,Diawara,Diawara,,3,3056,IK Sirius,IKS,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,1.8
-52,221997,Oscar,Krusnell,Krusnell,,3,3056,IK Sirius,IKS,2,DEF,a,,2477,0,4,10,34,1,0,0,5,0,0,20,21,0,52,309,128,68,14.6
-53,607699,Mohamed,Soumah,Soumah,,3,3056,IK Sirius,IKS,2,DEF,a,,1974,4,0,5,30,0,0,0,6,1,0,0,22,0,3,274,92,52,10.1
-54,449894,Tobias,Anker,Anker,,3,3056,IK Sirius,IKS,2,DEF,a,,2329,2,1,10,29,1,0,0,3,0,0,2,23,1,7,288,117,52,17.7
-55,186531,Henrik,Rönnlöf Castegren,Castegren,,3,3056,IK Sirius,IKS,2,DEF,a,,2430,3,0,9,33,0,0,0,0,0,0,3,17,0,13,280,116,50,28.4
-56,95814,Simon,Sandberg,Sandberg,,3,3056,IK Sirius,IKS,2,DEF,a,,596,0,0,3,7,0,0,0,1,0,0,0,5,0,3,79,36,43,1.0
+52,221997,Oscar,Krusnell,Krusnell,,3,3056,IK Sirius,IKS,2,DEF,a,,2567,0,4,11,34,1,0,0,5,0,0,20,22,0,52,320,135,68,15.0
+53,607699,Mohamed,Soumah,Soumah,,3,3056,IK Sirius,IKS,2,DEF,a,,2064,4,0,6,30,0,0,0,6,1,0,0,24,0,3,296,100,52,10.1
+54,449894,Tobias,Anker,Anker,,3,3056,IK Sirius,IKS,2,DEF,a,,2419,2,1,11,29,1,0,0,3,0,0,2,24,1,7,302,124,52,18.1
+55,186531,Henrik,Rönnlöf Castegren,Castegren,,3,3056,IK Sirius,IKS,2,DEF,a,,2520,3,0,10,33,0,0,0,0,0,0,3,19,0,13,306,124,50,28.2
+56,95814,Simon,Sandberg,Sandberg,,3,3056,IK Sirius,IKS,2,DEF,a,,597,0,0,3,7,0,0,0,1,0,0,0,5,0,3,80,37,43,1.0
 57,652493,Victor,Ekström,Ekström,,3,3056,IK Sirius,IKS,2,DEF,a,,664,1,1,3,8,0,0,0,1,0,0,0,8,1,2,100,45,41,1.0
 58,685671,Isaac,Höök,Höök,,3,3056,IK Sirius,IKS,2,DEF,n,Utlånad till Karlstad Fotboll. Kan spela för båda föreningarna.,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,43,0.1
 59,440610,Bogdan,Milovanov,Milovanov,,3,3056,IK Sirius,IKS,2,DEF,u,Utlånad till Gnistan.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0.9
 60,649760,Ben,Magnusson,Magnusson,,3,3056,IK Sirius,IKS,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0.7
-61,551051,Isak,Bjerkebo,Bjerkebo,,3,3056,IK Sirius,IKS,3,MID,a,,2534,15,11,11,32,0,0,1,0,0,0,15,0,5,48,104,195,91,58.4
-62,495439,Joakim,Persson,Persson,,3,3056,IK Sirius,IKS,3,MID,a,,1058,4,3,2,15,0,0,0,1,0,0,4,1,0,14,68,62,73,2.9
-63,634752,Neo,Jönsson,Jönsson,,3,3056,IK Sirius,IKS,3,MID,a,,828,2,2,4,8,0,0,0,3,0,0,5,1,2,15,52,50,68,3.5
+61,551051,Isak,Bjerkebo,Bjerkebo,,3,3056,IK Sirius,IKS,3,MID,a,,2611,15,11,12,32,0,0,1,0,0,0,15,0,5,48,106,198,91,57.9
+62,495439,Joakim,Persson,Persson,,3,3056,IK Sirius,IKS,3,MID,a,,1135,4,3,3,15,0,0,0,2,0,0,4,1,0,14,74,64,73,2.9
+63,634752,Neo,Jönsson,Jönsson,,3,3056,IK Sirius,IKS,3,MID,a,,840,2,2,4,8,0,0,0,3,0,0,6,1,2,17,52,52,68,3.5
 64,646004,Matthias,Nartey,Nartey,,3,3056,IK Sirius,IKS,3,MID,a,,219,1,1,0,4,0,0,0,0,0,0,0,0,1,1,24,20,63,0.1
-65,689689,Victor,Svensson,Svensson,,3,3056,IK Sirius,IKS,3,MID,a,,1729,3,4,10,21,0,0,0,2,0,0,4,2,1,20,139,88,55,1.0
-66,544951,Marcus,Lindberg,Lindberg,,3,3056,IK Sirius,IKS,3,MID,a,,2517,2,8,9,35,0,0,0,4,0,0,12,28,0,42,339,135,59,7.3
-67,531800,Melker,Heier,Heier,,3,3056,IK Sirius,IKS,3,MID,a,,2420,1,2,9,35,0,0,0,5,0,0,8,12,0,26,246,90,48,2.1
+65,689689,Victor,Svensson,Svensson,,3,3056,IK Sirius,IKS,3,MID,a,,1786,3,4,10,21,0,0,0,3,0,0,5,2,1,22,139,89,55,1.0
+66,544951,Marcus,Lindberg,Lindberg,,3,3056,IK Sirius,IKS,3,MID,a,,2607,2,9,10,35,0,0,0,4,0,0,12,29,0,42,353,142,59,7.2
+67,531800,Melker,Heier,Heier,,3,3056,IK Sirius,IKS,3,MID,a,,2510,1,2,10,35,0,0,0,5,0,0,8,13,0,26,258,94,48,2.0
 68,648969,Hugo,Mella,Mella,,3,3056,IK Sirius,IKS,3,MID,u,Utlånad till IFK Värnamo.,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,43,0.1
 69,503537,Robbie,Ure,Ure,,3,3056,IK Sirius,IKS,4,FWD,u,Har lämnat klubben.,1345,15,4,5,17,0,0,0,0,0,0,7,0,5,21,67,129,89,27.0
 70,701241,Samuel,Adindu,Adindu,,3,3056,IK Sirius,IKS,4,FWD,a,,594,1,2,1,12,0,0,0,1,0,0,2,2,1,10,68,37,63,0.4
-71,518598,Noel,Milleskog,Milleskog,,16,2961,Degerfors IF,DEG,4,FWD,a,,742,0,0,3,16,0,0,0,0,0,0,1,0,0,10,38,22,63,0.3
+71,518598,Noel,Milleskog,Milleskog,,16,2961,Degerfors IF,DEG,4,FWD,a,,811,0,0,4,16,0,0,0,0,0,0,1,0,0,10,42,24,63,0.4
 72,700374,Finlay,Neat,Neat,,3,3056,IK Sirius,IKS,4,FWD,u,Utlånad till Norrby IF.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,0.1
-73,578592,Elis,Bishesari,Bishesari,,4,244,IFK Göteborg,GBG,1,GK,a,,1170,0,0,0,29,0,0,0,0,0,37,0,0,0,2,114,26,50,9.1
-74,551066,Viktor,Andersson,V. Andersson,,4,244,IFK Göteborg,GBG,1,GK,a,,1440,0,0,5,20,0,0,0,0,0,42,0,0,0,1,152,64,48,1.2
+73,578592,Elis,Bishesari,Bishesari,,4,244,IFK Göteborg,GBG,1,GK,a,,1170,0,0,0,29,0,0,0,0,0,37,0,0,0,2,114,26,50,9.0
+74,551066,Viktor,Andersson,V. Andersson,,4,244,IFK Göteborg,GBG,1,GK,a,,1530,0,0,5,21,0,0,0,0,0,44,0,0,0,1,159,67,49,1.2
 75,179300,Jonathan,Rasheed,Rasheed,,4,244,IFK Göteborg,GBG,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.1
-76,654890,Noah,Tolf,Tolf,,4,244,IFK Göteborg,GBG,2,DEF,a,,1641,1,2,5,28,0,0,0,1,0,0,14,20,1,35,249,95,69,2.7
+76,654890,Noah,Tolf,Tolf,,4,244,IFK Göteborg,GBG,2,DEF,a,,1731,1,2,5,29,0,0,0,1,0,0,14,21,1,35,261,98,69,2.9
 77,240166,Alexander,Jallow,Jallow,,4,244,IFK Göteborg,GBG,2,DEF,a,,956,0,0,0,21,0,0,0,1,0,0,2,5,0,8,108,22,50,0.8
 78,232091,August,Erlingmark,Erlingmark,,4,244,IFK Göteborg,GBG,2,DEF,d,På väg tillbaka.,1553,1,0,1,35,0,0,0,4,0,0,1,14,0,6,195,42,53,3.8
 79,627127,Rockson,Yeboah,Yeboah,,4,244,IFK Göteborg,GBG,2,DEF,u,Har lämnat för Osasuna.,1195,2,1,1,28,0,0,0,2,1,0,0,22,0,2,225,53,54,1.3
-80,575855,Felix,Eriksson,Eriksson,,4,244,IFK Göteborg,GBG,2,DEF,a,,2031,2,4,4,37,0,0,0,4,0,0,4,10,2,17,209,86,50,0.9
-81,180662,Jonas,Bager,Bager,,4,244,IFK Göteborg,GBG,2,DEF,a,,1497,0,1,4,23,1,0,0,6,0,0,0,18,0,2,216,55,48,0.3
+80,575855,Felix,Eriksson,Eriksson,,4,244,IFK Göteborg,GBG,2,DEF,a,,2121,2,4,4,38,0,0,0,4,0,0,5,10,2,19,216,89,50,1.0
+81,180662,Jonas,Bager,Bager,,4,244,IFK Göteborg,GBG,2,DEF,a,,1497,0,1,4,23,1,0,0,6,0,0,0,18,0,2,216,55,48,0.4
 82,728654,Gabriel,Ersoy,Ersoy,,4,244,IFK Göteborg,GBG,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.1
-83,207884,Tobias,Heintz,Heintz,,4,244,IFK Göteborg,GBG,3,MID,a,,2271,6,6,6,41,0,0,1,6,0,0,30,3,1,81,152,133,98,7.2
-84,456052,Arbnor,Mucolli,Mucolli,,4,244,IFK Göteborg,GBG,3,MID,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,73,0.3
+83,207884,Tobias,Heintz,Heintz,,4,244,IFK Göteborg,GBG,3,MID,a,,2340,6,6,7,41,0,0,1,6,0,0,30,3,1,81,155,136,98,7.3
+84,456052,Arbnor,Mucolli,Mucolli,,4,244,IFK Göteborg,GBG,3,MID,i,Skadad.,10,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,73,0.3
 85,479433,Adam,Bergmark Wiberg,Bergmark Wiberg,,4,244,IFK Göteborg,GBG,3,MID,i,Skadad.,1540,1,3,4,36,0,0,0,3,0,0,11,1,0,31,91,63,69,1.6
 86,482450,Saidou,Alioum,Alioum,,4,244,IFK Göteborg,GBG,3,MID,u,Har lämnat klubben.,607,0,1,1,14,0,0,0,2,0,0,4,0,0,11,57,24,67,2.1
 87,213399,Ramon Pascal,Lundqvist,Lundqvist,,4,244,IFK Göteborg,GBG,3,MID,i,Skadad.,160,0,0,0,5,0,0,0,0,0,0,0,0,0,1,9,5,62,0.1
 88,648131,Benjamin,Brantlind,Brantlind,,4,244,IFK Göteborg,GBG,3,MID,u,Har lämnat klubben.,363,1,0,0,8,0,0,0,1,0,0,0,0,0,0,22,15,52,0.1
 89,531792,Filip,Ottosson,Ottosson,,4,244,IFK Göteborg,GBG,3,MID,u,Utlånad till Lillestrøm.,755,1,1,0,19,0,0,0,2,0,0,3,2,0,8,79,32,50,0.2
-90,246081,Kolbeinn,Thórdarson,Thórdarson,,4,244,IFK Göteborg,GBG,3,MID,a,,788,0,0,1,19,0,0,0,6,0,0,1,2,0,7,70,23,52,4.5
+90,246081,Kolbeinn,Thórdarson,Thórdarson,,4,244,IFK Göteborg,GBG,3,MID,a,,808,0,0,1,20,0,0,0,6,0,0,1,2,0,7,72,24,52,4.5
 91,495426,Imam,Jagne,Jagne,,4,244,IFK Göteborg,GBG,3,MID,u,Utlånad till Kifisia FC.,113,0,0,0,4,0,0,0,1,0,0,0,0,0,1,10,5,52,0.3
-92,515742,David,Kruse,Kruse,,4,244,IFK Göteborg,GBG,3,MID,a,,2446,2,1,4,45,0,0,0,4,0,0,9,14,0,33,259,91,48,4.1
+92,515742,David,Kruse,Kruse,,4,244,IFK Göteborg,GBG,3,MID,a,,2536,2,1,4,46,0,0,0,4,0,0,9,14,0,33,264,93,48,4.1
 93,705168,Leo,Radakovic,Radakovic,,4,244,IFK Göteborg,GBG,3,MID,a,,22,0,0,0,1,0,0,0,1,0,0,0,0,0,2,3,2,48,0.0
 94,511334,Lucas,Kåhed,Kåhed,,4,244,IFK Göteborg,GBG,3,MID,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 95,508143,Max,Fenger,Fenger,,4,244,IFK Göteborg,GBG,4,FWD,i,Sjuk.,529,0,1,0,9,0,0,0,2,0,0,3,0,0,8,38,25,79,7.8
 96,625775,Sebastian,Clemmensen,Clemmensen,,4,244,IFK Göteborg,GBG,4,FWD,u,Har lämnat klubben.,972,3,3,2,27,0,0,0,1,0,0,5,0,1,16,72,54,62,0.9
 97,581866,Tiago,Coimbra,Coimbra,,4,244,IFK Göteborg,GBG,4,FWD,a,,155,0,1,0,3,0,0,0,2,0,0,1,0,0,2,12,10,63,0.1
 98,689776,Alfons,Borén,Borén,,4,244,IFK Göteborg,GBG,4,FWD,a,,189,1,0,0,3,0,0,0,1,0,0,0,0,1,0,10,14,44,0.4
-99,243521,Isak,Pettersson,Pettersson,,5,375,IF Elfsborg,IFE,1,GK,a,,2250,0,0,9,24,0,1,0,1,0,69,0,0,0,2,210,120,53,14.4
+99,243521,Isak,Pettersson,Pettersson,,5,375,IF Elfsborg,IFE,1,GK,a,,2340,0,0,9,25,0,1,0,1,0,70,0,0,0,2,216,122,53,14.3
 100,173537,Tim,Erlandsson,Erlandsson,,5,375,IF Elfsborg,IFE,1,GK,u,Utlånad till Odds BK.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,1.2
 101,120722,Lucas,Hägg-Johansson,Hägg-Johansson,,5,375,IF Elfsborg,IFE,1,GK,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.2
-102,61795,Niklas,Hult,Hult,,5,375,IF Elfsborg,IFE,2,DEF,a,,2382,1,4,10,26,0,0,0,3,0,0,11,17,0,33,284,130,62,32.6
+102,61795,Niklas,Hult,Hult,,5,375,IF Elfsborg,IFE,2,DEF,a,,2458,1,4,10,27,0,0,0,3,0,0,11,17,0,33,289,132,62,32.8
 103,449942,Rasmus,Wikström,Wikström,,5,375,IF Elfsborg,IFE,2,DEF,a,,1819,2,0,6,19,0,0,0,3,0,0,0,17,0,5,266,88,53,2.5
-104,193792,Thomas,Isherwood,Isherwood,,5,375,IF Elfsborg,IFE,2,DEF,a,,2601,0,1,9,33,1,0,0,3,0,0,0,22,0,8,321,103,54,17.3
-105,114286,Sebastian,Holmén,Holmén,,5,375,IF Elfsborg,IFE,2,DEF,a,,1294,0,1,5,18,1,0,0,5,0,0,0,5,0,1,137,50,49,1.8
+104,193792,Thomas,Isherwood,Isherwood,,5,375,IF Elfsborg,IFE,2,DEF,a,,2691,0,1,9,34,1,0,0,4,0,0,0,23,0,8,336,105,54,17.2
+105,114286,Sebastian,Holmén,Holmén,,5,375,IF Elfsborg,IFE,2,DEF,a,,1384,0,1,5,19,1,0,0,5,0,0,0,6,0,1,150,53,49,1.8
 106,654712,Rufai,Mohammed,Mohammed,,5,375,IF Elfsborg,IFE,2,DEF,u,Utlånad till Venezia.,623,0,1,0,9,0,0,0,0,0,0,1,6,0,4,102,28,44,0.7
 107,581060,Buhari,Ibrahim,Ibrahim,,5,375,IF Elfsborg,IFE,2,DEF,u,Har lämnat klubben.,125,0,0,0,1,0,0,0,0,0,0,0,2,0,1,27,8,48,0.7
 108,648222,Ludvig,Richtner,Richtner,,5,375,IF Elfsborg,IFE,2,DEF,u,Utlånad till IFK Mariehamn.,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,48,0.0
 109,665379,Frode,Aronsson,Aronsson,,5,375,IF Elfsborg,IFE,2,DEF,u,Har lämnat klubben.,42,0,0,0,0,0,0,0,0,0,0,0,0,0,1,5,4,49,0.1
 110,690621,Ozor,Okeke,Okeke,,5,375,IF Elfsborg,IFE,2,DEF,u,Utlånad till IK Brage.,137,0,0,0,3,0,0,0,0,0,0,0,1,0,1,25,4,47,0.2
-111,177885,Arbër,Zeneli,A. Zeneli,,5,375,IF Elfsborg,IFE,3,MID,a,,1414,4,5,7,17,0,0,0,2,0,0,8,1,0,26,97,91,79,0.9
-112,114591,Simon,Hedlund,Hedlund,,5,375,IF Elfsborg,IFE,3,MID,a,,1108,0,1,4,11,0,0,0,0,0,0,1,1,0,9,88,45,68,2.0
-113,240234,Simon,Olsson,Olsson,,5,375,IF Elfsborg,IFE,3,MID,a,,2229,2,4,8,29,0,0,0,4,0,0,8,7,2,32,215,96,69,3.8
-114,491832,Ari,Sigurpálsson,Sigurpálsson,,5,375,IF Elfsborg,IFE,3,MID,a,,906,4,1,4,10,0,0,0,3,0,0,2,0,0,14,60,61,64,0.2
-115,538451,Julius,Beck,Beck,,5,375,IF Elfsborg,IFE,3,MID,a,,1912,1,2,7,21,0,0,0,2,0,0,14,7,0,49,191,84,62,0.2
+111,177885,Arbër,Zeneli,A. Zeneli,,5,375,IF Elfsborg,IFE,3,MID,a,,1479,4,5,7,18,0,0,0,2,0,0,9,1,0,28,101,94,79,0.9
+112,114591,Simon,Hedlund,Hedlund,,5,375,IF Elfsborg,IFE,3,MID,a,,1132,0,2,4,11,0,0,0,0,0,0,1,1,0,9,88,49,68,2.0
+113,240234,Simon,Olsson,Olsson,,5,375,IF Elfsborg,IFE,3,MID,a,,2305,2,4,8,30,0,0,0,4,0,0,8,8,2,32,227,99,69,3.8
+114,491832,Ari,Sigurpálsson,Sigurpálsson,,5,375,IF Elfsborg,IFE,3,MID,a,,919,4,1,4,10,0,0,0,3,0,0,2,0,0,15,60,62,64,0.2
+115,538451,Julius,Beck,Beck,,5,375,IF Elfsborg,IFE,3,MID,a,,1977,1,2,7,22,0,0,0,2,0,0,14,7,0,49,197,86,62,0.2
 116,578595,Gottfrid,Rapp,Rapp,,5,375,IF Elfsborg,IFE,3,MID,u,Utlånad till Stabaek.,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,3,58,0.1
 117,560982,Altti,Hellemaa,Hellemaa,,5,375,IF Elfsborg,IFE,3,MID,u,Utlånad till FF Jaro.,94,0,0,0,3,0,0,0,1,0,0,1,0,0,3,7,5,53,0.1
-118,193124,Julius,Magnusson,Magnusson,,5,375,IF Elfsborg,IFE,3,MID,a,,2507,5,4,9,32,0,0,0,5,0,0,5,22,2,19,311,126,52,17.6
+118,193124,Julius,Magnusson,Magnusson,,5,375,IF Elfsborg,IFE,3,MID,a,,2597,6,4,9,33,0,0,0,6,0,0,5,23,2,19,324,133,52,17.5
 119,509233,Frederik,Ihler,Ihler,,5,375,IF Elfsborg,IFE,4,FWD,u,Utlånad till FC Volendam.,542,2,1,2,8,0,0,0,2,0,0,1,0,0,7,36,30,67,0.9
 120,467607,Taylor,Silverholt,Silverholt,,5,375,IF Elfsborg,IFE,4,FWD,a,,660,1,2,3,8,0,0,0,1,0,0,1,0,1,4,23,34,62,2.8
-121,662679,Leo,Östman,Östman,,5,375,IF Elfsborg,IFE,4,FWD,a,,1830,11,3,7,24,0,0,0,2,0,0,1,1,3,10,105,116,64,12.3
+121,662679,Leo,Östman,Östman,,5,375,IF Elfsborg,IFE,4,FWD,a,,1920,11,3,7,25,0,0,0,2,0,0,1,1,3,11,110,118,64,12.5
 122,548936,Dion,Krasniqi,Krasniqi,,5,375,IF Elfsborg,IFE,4,FWD,a,,13,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,4,52,0.2
 123,119081,Per,Frick,Frick,,5,375,IF Elfsborg,IFE,4,FWD,a,,154,0,0,2,0,0,0,0,0,0,0,1,0,0,2,11,8,48,1.6
 124,111778,Andreas,Linde,Linde,,6,1959,BK Häcken,BKH,1,GK,a,,1035,0,0,3,16,0,0,0,1,0,45,0,0,0,0,100,49,50,0.4
-125,61824,Etrit,Berisha,Berisha,,6,1959,BK Häcken,BKH,1,GK,a,,1080,0,0,9,7,0,0,0,1,0,44,0,0,0,0,145,83,50,2.8
+125,61824,Etrit,Berisha,Berisha,,6,1959,BK Häcken,BKH,1,GK,a,,1170,0,0,9,8,0,0,0,2,0,47,0,0,0,0,164,85,50,2.6
 126,616926,David,Andersson,Andersson,,6,1959,BK Häcken,BKH,1,GK,a,,495,0,0,0,11,0,0,0,0,0,19,0,0,0,0,48,13,46,1.6
-127,170945,Adam,Lundkvist,Lundkvist,,6,1959,BK Häcken,BKH,2,DEF,a,,2124,0,4,11,28,0,0,0,4,0,0,8,13,0,23,251,113,54,2.4
-128,192336,Brice,Wembangomo,Wembangomo,,6,1959,BK Häcken,BKH,2,DEF,a,,2352,1,4,11,31,0,0,0,3,0,0,5,15,0,22,278,122,57,5.1
-129,105562,Filip,Helander,Helander,,6,1959,BK Häcken,BKH,2,DEF,a,,2173,1,1,11,29,0,0,0,4,0,0,2,22,0,6,299,114,52,6.1
+127,170945,Adam,Lundkvist,Lundkvist,,6,1959,BK Häcken,BKH,2,DEF,a,,2195,0,4,11,29,0,0,0,4,0,0,8,13,0,23,260,115,54,2.4
+128,192336,Brice,Wembangomo,Wembangomo,,6,1959,BK Häcken,BKH,2,DEF,a,,2442,1,4,11,32,0,0,0,3,0,0,6,15,0,25,285,125,57,5.2
+129,105562,Filip,Helander,Helander,,6,1959,BK Häcken,BKH,2,DEF,a,,2263,1,1,11,30,0,0,0,4,0,0,2,22,0,6,308,116,52,5.9
 130,94660,Johan,Hammar,Hammar,,25,417,Örgryte IS,ÖIS,2,DEF,a,,941,0,3,1,21,0,0,0,1,0,0,0,13,0,0,147,46,46,0.7
-131,226118,Leo,Väisänen,Väisänen,,6,1959,BK Häcken,BKH,2,DEF,a,,501,0,0,4,6,0,0,0,0,1,0,0,3,0,1,57,28,48,0.1
+131,226118,Leo,Väisänen,Väisänen,,6,1959,BK Häcken,BKH,2,DEF,a,,513,0,0,4,6,0,0,0,0,1,0,0,3,0,1,61,29,48,0.1
 132,649807,Filip,Öhman,Öhman,,6,1959,BK Häcken,BKH,2,DEF,i,Skadad.,81,0,0,0,3,0,0,0,0,0,0,0,1,0,0,11,2,42,0.3
-133,571644,Olle,Samuelsson,Samuelsson,,6,1959,BK Häcken,BKH,2,DEF,a,,711,0,1,2,10,0,0,0,1,0,0,2,3,0,6,97,33,42,0.4
+133,571644,Olle,Samuelsson,Samuelsson,,6,1959,BK Häcken,BKH,2,DEF,a,,729,0,1,2,10,0,0,0,1,0,0,2,3,0,7,101,34,42,0.4
 134,560290,Ben,Engdahl,Engdahl,,6,1959,BK Häcken,BKH,2,DEF,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.1
-135,658069,Harry,Hilvenius,Hilvenius,,6,1959,BK Häcken,BKH,2,DEF,a,,2061,1,0,10,25,1,0,0,1,0,0,0,27,0,3,297,107,47,4.4
+135,658069,Harry,Hilvenius,Hilvenius,,6,1959,BK Häcken,BKH,2,DEF,a,,2151,1,0,10,26,1,0,0,1,0,0,0,27,0,3,305,109,47,4.1
 136,153822,Jacob,Barrett Laursen,Barrett Laursen,,6,1959,BK Häcken,BKH,2,DEF,u,Har avslutat karriären.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
-137,45097,Mikkel,Rygaard,Rygaard,,6,1959,BK Häcken,BKH,3,MID,a,,2013,5,6,10,27,0,0,0,5,0,0,24,7,0,64,166,130,85,2.5
+137,45097,Mikkel,Rygaard,Rygaard,,6,1959,BK Häcken,BKH,3,MID,a,,2103,5,6,10,28,0,0,0,5,0,0,25,7,0,66,174,133,85,2.6
 138,593205,Jeremy,Agbonifo,Agbonifo,,6,1959,BK Häcken,BKH,3,MID,u,Har lämnat klubben.,233,1,1,0,5,0,0,0,3,0,0,2,0,0,8,22,16,82,0.2
 139,431837,Amor,Layouni,Layouni,,6,1959,BK Häcken,BKH,3,MID,u,Har lämnat klubben.,700,1,6,2,9,0,0,0,2,0,0,5,0,0,16,30,45,79,2.2
-140,531725,Julius,Lindberg,Lindberg,,6,1959,BK Häcken,BKH,3,MID,a,,2190,9,10,13,23,0,0,0,4,0,0,20,2,4,55,156,162,87,16.0
+140,531725,Julius,Lindberg,Lindberg,,6,1959,BK Häcken,BKH,3,MID,a,,2267,9,10,13,24,0,0,0,4,0,0,20,2,4,56,164,164,87,14.7
 141,545891,Sanders,Ngabo,Ngabo,,6,1959,BK Häcken,BKH,3,MID,u,Utlånad till Lyngby BK.,233,0,0,0,8,0,0,0,0,0,0,4,0,0,10,18,16,63,0.1
-142,502513,David,Seger,Seger,,6,1959,BK Häcken,BKH,3,MID,a,,1119,0,3,9,11,0,0,0,2,0,0,4,8,0,20,130,58,63,0.2
+142,502513,David,Seger,Seger,,6,1959,BK Häcken,BKH,3,MID,a,,1182,0,3,9,12,0,0,0,2,0,0,5,8,0,22,135,61,63,0.2
 143,531755,Danilo,Al-Saed,Al-Saed,,6,1959,BK Häcken,BKH,3,MID,u,Utlånad till HamKam.,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,56,0.1
 144,608215,Pontus,Dahbo,Dahbo,,6,1959,BK Häcken,BKH,3,MID,u,Utlånad till Vitesse.,178,0,0,0,6,0,0,0,1,0,0,0,1,0,1,28,10,57,0.2
 145,490896,Silas,Andersen,Andersen,,6,1959,BK Häcken,BKH,3,MID,u,Har lämnat klubben.,782,3,0,2,12,0,0,0,4,0,0,4,6,0,10,101,41,59,3.8
 146,627399,Severin,Nioule,Nioule,,6,1959,BK Häcken,BKH,3,MID,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
-147,728671,Abdoulaye,Doumbia,Doumbia,,6,1959,BK Häcken,BKH,3,MID,a,,2338,2,4,12,29,0,0,0,8,0,0,7,38,0,24,424,124,57,3.9
+147,728671,Abdoulaye,Doumbia,Doumbia,,6,1959,BK Häcken,BKH,3,MID,a,,2428,2,4,12,30,0,0,0,9,0,0,7,40,0,24,441,127,57,3.8
 148,682584,Sabri,Kondo,Kondo,,6,1959,BK Häcken,BKH,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
 149,658070,Malte,Ljungkull,Ljungkull,,6,1959,BK Häcken,BKH,3,MID,n,Utlånad till Norrby IF.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
-150,692479,Adrian,Svanbäck,Svanbäck,,6,1959,BK Häcken,BKH,4,FWD,a,,2265,8,9,13,27,0,0,0,3,0,0,8,1,2,31,127,132,82,11.4
-151,570094,Gustav,Lindgren,Lindgren,,6,1959,BK Häcken,BKH,4,FWD,a,,2196,14,3,12,31,0,0,0,4,0,0,6,0,6,21,70,141,83,17.0
+150,692479,Adrian,Svanbäck,Svanbäck,,6,1959,BK Häcken,BKH,4,FWD,a,,2355,8,9,13,28,0,0,0,4,0,0,9,1,2,33,130,134,82,10.8
+151,570094,Gustav,Lindgren,Lindgren,,6,1959,BK Häcken,BKH,4,FWD,a,,2273,14,3,12,32,0,0,0,4,0,0,6,0,6,21,71,143,83,17.0
 152,659286,Christ,Wawa,Wawa,,6,1959,BK Häcken,BKH,4,FWD,a,,80,1,0,0,1,0,0,0,1,0,0,0,0,0,0,2,8,58,0.2
-153,182413,Jacob,Rinne,Rinne,,7,1406,Djurgården,DIF,1,GK,a,,2520,0,1,13,26,1,0,0,0,0,79,0,0,0,3,285,144,61,12.3
+153,182413,Jacob,Rinne,Rinne,,7,1406,Djurgården,DIF,1,GK,a,,2610,0,1,14,26,1,0,0,0,0,82,0,0,0,3,294,152,61,11.8
 154,210226,Filip,Manojlovic,Manojlovic,,7,1406,Djurgården,DIF,1,GK,u,Utlånad till IK Start.,90,0,0,0,2,0,0,0,0,0,2,0,0,0,0,7,2,52,1.2
 155,156607,Malkolm,Nilsson Säfqvist,Nilsson Säfqvist,,7,1406,Djurgården,DIF,1,GK,u,Avslutat karriären.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.1
 156,644622,Max,Larsson,Larsson,,7,1406,Djurgården,DIF,2,DEF,a,,1452,0,2,6,15,0,0,0,4,0,0,5,12,0,22,179,78,66,2.5
-157,443250,Adam,Ståhl,Ståhl,,7,1406,Djurgården,DIF,2,DEF,a,,1663,1,2,8,20,0,0,0,3,0,0,3,9,0,15,177,90,64,3.1
+157,443250,Adam,Ståhl,Ståhl,,7,1406,Djurgården,DIF,2,DEF,a,,1753,1,2,9,20,0,0,0,3,0,0,3,9,0,16,185,96,64,3.1
 158,501588,Leon,Hien,Hien,,7,1406,Djurgården,DIF,2,DEF,u,Utlånad till Tromsö IL.,127,0,0,0,2,0,0,0,1,0,0,0,1,0,0,20,5,52,2.7
-159,195882,Miro,Tenho,Tenho,,7,1406,Djurgården,DIF,2,DEF,a,,2313,2,0,12,23,0,0,0,6,0,0,0,16,0,4,260,114,60,10.8
-160,189744,Piotr,Johansson,Johansson,,7,1406,Djurgården,DIF,2,DEF,a,,2026,2,4,11,19,0,0,0,1,0,0,5,13,0,18,231,128,59,9.8
-161,522166,Mikael,Marqués,Marqués,,7,1406,Djurgården,DIF,2,DEF,a,,943,1,1,2,17,0,0,0,2,1,0,2,9,1,5,138,45,54,0.4
-162,157818,Jacob,Une,Une,,7,1406,Djurgården,DIF,2,DEF,a,,1954,1,0,12,16,0,0,0,4,0,0,0,19,0,1,245,109,55,3.8
+159,195882,Miro,Tenho,Tenho,,7,1406,Djurgården,DIF,2,DEF,a,,2403,2,0,13,23,0,0,0,6,0,0,0,17,0,4,271,121,60,10.3
+160,189744,Piotr,Johansson,Johansson,,7,1406,Djurgården,DIF,2,DEF,a,,2116,2,4,12,19,0,0,0,1,0,0,5,14,0,18,242,135,59,9.4
+161,522166,Mikael,Marqués,Marqués,,7,1406,Djurgården,DIF,2,DEF,a,,953,1,1,2,17,0,0,0,2,1,0,2,9,1,5,139,46,54,0.4
+162,157818,Jacob,Une,Une,,7,1406,Djurgården,DIF,2,DEF,a,,2044,1,0,13,16,0,0,0,4,0,0,0,20,0,1,255,116,54,3.5
 163,244449,Mikael,Anderson,Anderson,,7,1406,Djurgården,DIF,3,MID,u,Har lämnat klubben.,199,2,1,0,5,0,0,0,0,0,0,1,0,0,5,20,19,84,0.5
-164,226964,Jeppe,Okkels,Okkels,,7,1406,Djurgården,DIF,3,MID,a,,1417,5,3,8,12,0,0,0,1,0,0,5,0,1,17,98,88,72,0.8
-165,250995,Nino,Zugelj,Zugelj,,4,244,IFK Göteborg,GBG,3,MID,a,,769,4,0,5,7,0,0,0,1,0,0,3,0,0,10,61,51,74,0.5
+164,226964,Jeppe,Okkels,Okkels,,7,1406,Djurgården,DIF,3,MID,a,,1489,5,3,9,12,0,0,0,1,0,0,5,0,1,18,103,91,72,0.8
+165,250995,Nino,Zugelj,Zugelj,,4,244,IFK Göteborg,GBG,3,MID,a,,828,4,0,5,7,0,0,0,2,0,0,3,0,0,10,67,51,74,0.5
 166,467599,Oskar,Fallenius,Fallenius,,7,1406,Djurgården,DIF,3,MID,a,,934,2,5,3,13,0,0,0,1,0,0,4,1,0,14,89,61,75,1.6
-167,632100,Bo,Hegland,Hegland,,7,1406,Djurgården,DIF,3,MID,a,,2426,11,17,13,26,0,0,0,2,0,0,29,3,4,81,166,211,84,53.8
-168,644626,Patric,Åslund,Åslund,,7,1406,Djurgården,DIF,3,MID,a,,1745,6,3,12,17,0,0,0,0,0,0,6,1,2,28,122,109,65,3.7
-169,610168,Matias,Siltanen,Siltanen,,7,1406,Djurgården,DIF,3,MID,a,,2497,0,3,12,28,0,0,0,3,0,0,7,18,0,27,289,100,51,3.1
-170,635340,Peter,Langhoff,Langhoff,,7,1406,Djurgården,DIF,3,MID,a,,466,0,0,0,6,0,0,0,2,0,0,2,2,0,9,63,24,51,0.1
+167,632100,Bo,Hegland,Hegland,,7,1406,Djurgården,DIF,3,MID,a,,2505,11,17,14,26,0,0,0,2,0,0,29,4,4,82,176,215,84,53.4
+168,644626,Patric,Åslund,Åslund,,7,1406,Djurgården,DIF,3,MID,a,,1745,6,3,12,17,0,0,0,0,0,0,6,1,2,28,122,109,65,3.6
+169,610168,Matias,Siltanen,Siltanen,,7,1406,Djurgården,DIF,3,MID,a,,2587,1,3,13,28,0,0,0,3,0,0,7,19,1,27,302,110,51,3.1
+170,635340,Peter,Langhoff,Langhoff,,7,1406,Djurgården,DIF,3,MID,a,,492,0,0,0,6,0,0,0,2,0,0,2,2,0,9,67,25,51,0.1
 171,649814,Ahmed,Saeed,Saeed,,7,1406,Djurgården,DIF,3,MID,n,Utlånad till FC Arlanda. Kan spela för båda klubbarna.,42,0,0,0,1,0,0,0,0,0,0,0,0,0,1,9,3,52,0.0
 172,447144,Hampus,Finndell,Finndell,,7,1406,Djurgården,DIF,3,MID,u,Har lämnat klubben.,1010,1,1,5,15,0,0,0,2,0,0,3,4,0,14,107,45,50,0.6
-173,505629,Daniel,Stensson,Stensson,,7,1406,Djurgården,DIF,3,MID,a,,1048,0,2,6,7,0,0,0,4,0,0,5,10,0,19,168,54,43,0.3
-174,499336,Kristian,Lien,Lien,,7,1406,Djurgården,DIF,4,FWD,a,,2420,16,6,12,28,0,0,2,2,0,0,11,1,6,32,89,167,102,39.3
+173,505629,Daniel,Stensson,Stensson,,7,1406,Djurgården,DIF,3,MID,a,,1111,0,2,7,7,0,0,0,5,0,0,6,11,0,21,183,58,43,0.3
+174,499336,Kristian,Lien,Lien,,7,1406,Djurgården,DIF,4,FWD,a,,2510,16,7,13,28,0,0,2,2,0,0,11,1,6,33,93,172,102,37.9
 175,445985,Santeri,Haarala,Haarala,,7,1406,Djurgården,DIF,4,FWD,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0.6
 176,631178,Kalipha,Jawla,Jawla,,7,1406,Djurgården,DIF,4,FWD,u,Utlånad till Östers IF.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,0.1
-177,428645,Samuel,Brolin,Brolin,,10,2594,Kalmar FF,KFF,1,GK,a,,1980,0,0,5,33,0,0,0,0,0,73,0,0,0,0,231,83,45,4.2
+177,428645,Samuel,Brolin,Brolin,,10,2594,Kalmar FF,KFF,1,GK,a,,2070,0,0,6,33,0,0,0,0,0,76,0,0,0,0,237,91,45,4.2
 178,565445,Jakob,Kindberg,Kindberg,,10,2594,Kalmar FF,KFF,1,GK,a,,630,0,0,0,12,0,0,0,0,0,23,0,0,0,0,75,18,45,0.7
-179,82769,Lars,Sætra,Sætra,,10,2594,Kalmar FF,KFF,2,DEF,a,,1899,0,0,3,33,0,0,0,3,0,0,0,13,0,4,223,58,46,1.2
-180,565491,Victor,Larsson,Larsson,,10,2594,Kalmar FF,KFF,2,DEF,a,,2249,0,0,5,36,0,0,0,3,0,0,6,13,0,21,255,80,43,1.4
+179,82769,Lars,Sætra,Sætra,,10,2594,Kalmar FF,KFF,2,DEF,a,,1989,0,0,4,33,0,0,0,3,0,0,0,13,0,5,227,64,46,1.2
+180,565491,Victor,Larsson,Larsson,,10,2594,Kalmar FF,KFF,2,DEF,a,,2339,0,0,6,36,0,0,0,3,0,0,7,14,0,23,266,88,43,1.5
 181,728674,Sodiq,Lawal,Lawal,,10,2594,Kalmar FF,KFF,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,0.1
 182,538716,Sivert,Øverby,Øverby,,10,2594,Kalmar FF,KFF,2,DEF,a,,622,0,0,1,16,0,0,0,0,0,0,2,4,0,11,85,31,42,0.2
 183,560980,Rony,Jansson,Jansson,,10,2594,Kalmar FF,KFF,2,DEF,u,Har lämnat klubben.,1260,3,3,2,20,0,0,0,1,0,0,7,5,0,20,121,69,52,3.5
 184,425248,Aboubacar,Keita,Keita,,10,2594,Kalmar FF,KFF,2,DEF,a,,700,2,0,0,13,1,0,0,0,0,0,0,5,0,1,90,27,44,0.2
 185,648958,Zakarias,Råvik,Råvik,,10,2594,Kalmar FF,KFF,2,DEF,a,,345,0,0,1,6,1,0,0,0,0,0,0,2,0,0,46,15,41,0.1
 186,438836,Achraf,Dari,Dari,,10,2594,Kalmar FF,KFF,2,DEF,u,Har lämnat klubben.,745,1,0,2,11,0,0,0,1,0,0,0,4,0,0,82,32,50,0.5
-187,560990,Marius,Söderbäck,Söderbäck,,10,2594,Kalmar FF,KFF,3,MID,a,,1562,2,3,2,29,0,0,0,1,0,0,7,4,0,23,153,73,60,0.4
-188,516874,Charles,Sagoe Jr,Sagoe Jr,,10,2594,Kalmar FF,KFF,3,MID,a,,2464,3,9,7,39,0,0,0,0,0,0,22,11,2,55,232,141,63,18.2
+187,560990,Marius,Söderbäck,Söderbäck,,10,2594,Kalmar FF,KFF,3,MID,a,,1632,2,3,3,29,0,0,0,1,0,0,8,4,0,25,159,77,60,0.4
+188,516874,Charles,Sagoe Jr,Sagoe Jr,,10,2594,Kalmar FF,KFF,3,MID,a,,2550,3,11,8,39,0,0,0,0,0,0,23,11,2,58,239,151,63,18.2
 189,551213,Nassef,Chourak,Chourak,,10,2594,Kalmar FF,KFF,3,MID,a,,1099,0,0,3,18,0,0,0,2,0,0,4,3,0,14,106,37,55,0.2
-190,114595,Melker,Hallberg,Hallberg,,10,2594,Kalmar FF,KFF,3,MID,a,,1499,0,2,4,25,1,0,0,2,0,0,8,4,0,23,126,59,48,0.2
-191,487389,Carl,Gustafsson,Gustafsson,,10,2594,Kalmar FF,KFF,3,MID,a,,1655,2,1,4,29,0,0,0,2,0,0,5,22,1,17,255,81,47,0.5
-192,565481,Abdussalam,Magashy,Magashy,,10,2594,Kalmar FF,KFF,3,MID,a,,927,1,1,1,19,0,0,0,1,0,0,1,0,0,9,70,37,48,0.1
+190,114595,Melker,Hallberg,Hallberg,,10,2594,Kalmar FF,KFF,3,MID,a,,1505,0,2,4,25,1,0,0,2,0,0,8,4,0,23,127,60,48,0.2
+191,487389,Carl,Gustafsson,Gustafsson,,10,2594,Kalmar FF,KFF,3,MID,a,,1745,3,2,5,29,0,0,0,2,0,0,6,23,2,20,265,95,47,0.5
+192,565481,Abdussalam,Magashy,Magashy,,10,2594,Kalmar FF,KFF,3,MID,a,,932,2,1,1,19,0,0,0,1,0,0,1,0,0,9,70,43,48,0.1
 193,548882,Abdi Mohamed,Sabriye,Sabriye,,10,2594,Kalmar FF,KFF,3,MID,u,Utlånad till FF Jaro.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.0
-194,156670,Robert,Gojani,Gojani,,10,2594,Kalmar FF,KFF,3,MID,a,,1883,0,2,5,31,0,0,0,1,0,0,5,9,0,18,192,69,45,0.6
-195,617617,William,Andersson,W. Andersson,,10,2594,Kalmar FF,KFF,3,MID,d,Utlånad till FK Karlskrona. Kan spela för båda klubbarna.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,2.4
+194,156670,Robert,Gojani,Gojani,,10,2594,Kalmar FF,KFF,3,MID,a,,1966,0,2,6,31,0,0,0,1,0,0,5,9,0,18,200,72,45,0.6
+195,617617,William,Andersson,W. Andersson,,10,2594,Kalmar FF,KFF,3,MID,d,Utlånad till FK Karlskrona. Kan spela för båda klubbarna.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,2.5
 196,510920,Malcolm,Stolt,Stolt,,10,2594,Kalmar FF,KFF,4,FWD,a,,174,0,0,0,3,0,0,0,1,0,0,0,0,0,3,8,6,53,0.1
-197,628702,Vilmer,Tyrén,Tyrén,,10,2594,Kalmar FF,KFF,4,FWD,a,,795,2,2,1,14,0,0,0,1,0,0,1,0,1,6,30,39,52,0.6
+197,628702,Vilmer,Tyrén,Tyrén,,10,2594,Kalmar FF,KFF,4,FWD,a,,879,4,4,2,14,0,0,0,1,0,0,2,0,1,9,35,58,52,0.6
 198,504077,Anthony,Olusanya,Olusanya,,10,2594,Kalmar FF,KFF,4,FWD,u,Har lämnat klubben.,659,2,0,2,8,0,0,0,1,0,0,1,0,1,4,40,30,49,0.3
-199,692489,Charlie,Rosenquist,Rosenquist,,7,1406,Djurgården,DIF,4,FWD,a,,1979,8,1,5,30,0,0,0,2,0,0,4,2,2,18,125,100,51,10.5
-200,512683,Emeka,Nnamani,Nnamani,,10,2594,Kalmar FF,KFF,4,FWD,a,,181,0,0,0,3,0,0,0,0,0,0,0,0,0,3,7,13,42,1.9
-201,61760,Kristoffer,Nordfeldt,Nordfeldt,,12,195,AIK,AIK,1,GK,a,,2430,0,1,5,45,0,1,0,5,0,105,0,0,0,1,186,106,53,17.1
+199,692489,Charlie,Rosenquist,Rosenquist,,7,1406,Djurgården,DIF,4,FWD,a,,2024,8,1,5,30,0,0,0,3,0,0,4,2,2,18,128,100,51,10.4
+200,512683,Emeka,Nnamani,Nnamani,,10,2594,Kalmar FF,KFF,4,FWD,a,,184,0,0,0,3,0,0,0,0,0,0,0,0,0,3,7,14,42,2.1
+201,61760,Kristoffer,Nordfeldt,Nordfeldt,,12,195,AIK,AIK,1,GK,a,,2520,0,1,5,50,0,1,0,5,0,110,0,0,0,1,194,106,53,17.2
 202,208348,Kalle,Joelsson,Joelsson,,12,195,AIK,AIK,1,GK,a,,180,0,0,0,4,0,0,0,0,0,5,0,0,0,0,21,4,49,0.2
-203,219009,Mads,Thychosen,Thychosen,,12,195,AIK,AIK,2,DEF,a,,1427,0,1,3,30,0,0,0,5,0,0,2,10,0,9,153,45,59,2.0
+203,219009,Mads,Thychosen,Thychosen,,12,195,AIK,AIK,2,DEF,a,,1472,0,1,3,33,0,0,0,5,0,0,2,10,0,9,154,45,59,2.0
 204,687764,Lukas,Bergquist,Bergquist,,12,195,AIK,AIK,2,DEF,a,,1135,0,2,4,18,0,0,0,2,0,0,5,6,0,15,125,55,56,2.4
 205,530068,Eskil,Edh,Edh,,12,195,AIK,AIK,2,DEF,a,,833,1,0,0,19,0,0,0,3,0,0,1,8,1,5,115,26,53,0.2
 206,202456,Sotirios,Papagiannopoulos,Papagiannopoulos,,12,195,AIK,AIK,2,DEF,i,Skadad.,718,0,0,4,10,0,0,0,2,0,0,0,4,0,1,87,34,52,3.9
 207,486847,Ibrahim,Cissé,Cissé,,12,195,AIK,AIK,2,DEF,i,Skadad.,720,1,0,1,12,0,0,0,2,0,0,0,9,0,0,95,29,52,5.2
-208,570532,Fredrik,Nissen,Nissen,,12,195,AIK,AIK,2,DEF,a,,323,0,0,2,5,0,0,0,1,0,0,0,0,0,0,29,16,53,0.0
-209,649825,Charlie,Pavey,Pavey,,12,195,AIK,AIK,2,DEF,a,,479,1,0,1,6,0,0,0,2,0,0,3,1,0,8,42,23,45,1.4
-210,613677,Wilmer,Olofsson,Olofsson,,12,195,AIK,AIK,2,DEF,a,,885,0,1,1,19,0,0,0,2,0,0,0,7,0,1,119,29,42,0.8
-211,558950,Ahmad,Faqa,Faqa,,16,2961,Degerfors IF,DEG,2,DEF,a,,1303,0,0,3,18,1,0,0,3,0,0,0,21,0,0,240,57,43,0.5
+208,570532,Fredrik,Nissen,Nissen,,12,195,AIK,AIK,2,DEF,a,,413,0,0,2,10,0,0,0,1,0,0,0,0,0,0,38,16,53,0.0
+209,649825,Charlie,Pavey,Pavey,,12,195,AIK,AIK,2,DEF,a,,524,1,0,1,8,0,0,0,2,0,0,3,1,0,8,49,23,45,1.5
+210,613677,Wilmer,Olofsson,Olofsson,,12,195,AIK,AIK,2,DEF,a,,885,0,1,1,19,0,0,0,2,0,0,0,7,0,1,119,29,42,0.7
+211,558950,Ahmad,Faqa,Faqa,,16,2961,Degerfors IF,DEG,2,DEF,a,,1393,0,0,3,20,1,0,0,4,0,0,0,23,0,0,257,59,43,0.5
 212,136380,Bersant,Celina,Celina,,12,195,AIK,AIK,3,MID,u,Har lämnat klubben.,781,2,3,1,13,0,0,0,2,0,0,3,1,1,9,54,41,78,3.9
-213,223089,Johan,Hove,Hove,,12,195,AIK,AIK,3,MID,a,,2373,11,3,5,43,0,0,0,4,0,0,12,4,2,32,174,136,73,11.6
+213,223089,Johan,Hove,Hove,,12,195,AIK,AIK,3,MID,a,,2463,11,3,5,48,0,0,0,4,0,0,12,4,2,32,178,138,73,11.4
 214,700308,Zadok,Yohanna,Yohanna,,12,195,AIK,AIK,3,MID,u,Har lämnat klubben.,579,2,3,1,9,0,0,0,2,0,0,2,2,1,8,45,36,64,15.1
-215,629584,Axel,Kouame,Kouame,,12,195,AIK,AIK,3,MID,a,,1504,6,4,4,28,0,0,0,1,0,0,14,2,1,38,90,99,60,5.6
+215,629584,Axel,Kouame,Kouame,,12,195,AIK,AIK,3,MID,a,,1594,6,4,4,33,0,0,0,1,0,0,15,2,1,40,95,102,60,5.3
 216,500155,Áron,Csongvai,Csongvai,,12,195,AIK,AIK,3,MID,u,Har lämnat klubben.,1052,1,1,1,18,0,0,0,2,0,0,5,7,0,15,116,43,59,1.1
 217,449949,Amel,Mujanic,Mujanic,,12,195,AIK,AIK,3,MID,a,,855,0,0,2,11,0,0,0,4,0,0,1,1,0,7,70,23,56,0.6
 218,578599,Taha,Ayari,Ayari,,12,195,AIK,AIK,3,MID,a,,871,2,4,1,16,0,0,0,2,0,0,4,2,1,15,78,52,52,1.0
 219,587151,Victor,Andersson,Andersson,,12,195,AIK,AIK,3,MID,u,Har lämnat klubben.,503,2,1,1,10,0,0,0,1,0,0,1,0,0,4,23,31,54,0.1
-220,206370,Dino,Besirovic,Besirovic,,12,195,AIK,AIK,3,MID,a,,1365,1,2,4,25,0,0,0,5,0,0,4,6,0,12,136,52,48,0.8
+220,206370,Dino,Besirovic,Besirovic,,12,195,AIK,AIK,3,MID,a,,1455,1,2,4,30,0,0,0,6,0,0,4,7,0,12,146,54,48,0.7
 221,658065,Andreas,Redkin,Redkin,,12,195,AIK,AIK,3,MID,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.0
-222,240772,Martin,Ellingsen,Ellingsen,,12,195,AIK,AIK,3,MID,a,,149,0,0,1,0,0,0,0,2,0,0,0,1,0,1,27,5,47,0.0
-223,608200,Abdihakin,Ali,Ali,,12,195,AIK,AIK,3,MID,a,,1497,1,3,1,33,0,0,0,4,0,0,5,6,0,21,141,60,48,0.3
-224,704823,Adrián,Helm,Helm,,12,195,AIK,AIK,3,MID,i,Skadad.,127,1,1,0,3,0,0,0,0,0,0,0,0,1,2,19,13,47,0.0
-225,632564,Stanley,Wilson,Wilson,,12,195,AIK,AIK,3,MID,a,,1008,0,2,1,19,1,0,0,3,0,0,2,6,0,12,116,34,44,0.9
+222,240772,Martin,Ellingsen,Ellingsen,,12,195,AIK,AIK,3,MID,a,,229,0,0,1,4,0,0,0,2,0,0,0,1,0,2,36,7,47,0.0
+223,608200,Abdihakin,Ali,Ali,,12,195,AIK,AIK,3,MID,a,,1542,1,3,1,36,0,0,0,5,0,0,5,6,0,22,148,60,48,0.3
+224,704823,Adrián,Helm,Helm,,12,195,AIK,AIK,3,MID,i,Skadad.,127,1,1,0,3,0,0,0,0,0,0,0,0,1,2,19,13,46,0.0
+225,632564,Stanley,Wilson,Wilson,,12,195,AIK,AIK,3,MID,a,,1053,0,2,1,21,1,0,0,3,0,0,2,6,0,12,117,35,44,0.9
 226,657197,Linus,Järeteg,Järeteg,,12,195,AIK,AIK,3,MID,a,,174,0,0,0,4,0,0,0,0,0,0,0,0,0,2,32,12,44,0.0
-227,699275,Yannick,Geiger,Geiger,,12,195,AIK,AIK,3,MID,a,,1085,1,0,1,22,0,0,0,3,0,0,1,5,1,9,133,41,43,0.4
+227,699275,Yannick,Geiger,Geiger,,12,195,AIK,AIK,3,MID,a,,1094,1,0,1,23,0,0,0,3,0,0,1,5,1,9,134,42,42,0.4
 228,554831,Erik,Flataker,Flataker,,12,195,AIK,AIK,4,FWD,u,Har lämnat klubben.,401,0,1,0,5,0,0,0,0,0,0,2,1,0,6,25,16,66,1.2
-229,649817,Kevin,Filling,Filling,,12,195,AIK,AIK,4,FWD,a,,1057,2,5,3,19,0,0,0,2,0,0,4,0,0,12,56,55,62,2.1
-230,570080,Robin,Wallinder,Wallinder,,14,2360,Mjällby AIF,MAIF,1,GK,a,,1800,0,0,4,32,0,0,0,0,0,67,0,0,0,0,215,72,58,7.4
+229,649817,Kevin,Filling,Filling,,12,195,AIK,AIK,4,FWD,a,,1131,2,5,3,23,0,0,0,2,0,0,5,0,0,14,62,58,62,2.1
+230,570080,Robin,Wallinder,Wallinder,,14,2360,Mjällby AIF,MAIF,1,GK,a,,1800,0,0,4,32,0,0,0,0,0,67,0,0,0,0,215,72,57,7.4
 231,88286,Alexander,Lundin,Lundin,,14,2360,Mjällby AIF,MAIF,1,GK,a,,540,0,0,1,6,0,0,0,0,0,20,0,0,0,0,62,25,54,0.8
 232,515175,Amar,Dzevlan,Dzevlan,,14,2360,Mjällby AIF,MAIF,1,GK,u,Utlånad till Nordic United FC.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.6
-233,512351,Axel,Norén,Norén,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,2012,0,1,6,32,0,0,0,3,1,0,0,26,0,9,311,82,62,12.0
+233,512351,Axel,Norén,Norén,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,2102,0,1,6,34,0,0,0,3,1,0,0,27,0,10,326,84,62,12.0
 234,225046,Timo,Stavitski,Stavitski,,14,2360,Mjällby AIF,MAIF,2,DEF,i,Skadad.,112,0,0,0,3,0,0,0,0,0,0,0,0,0,2,13,3,58,1.5
-235,111810,Tom,Pettersson,Pettersson,,14,2360,Mjällby AIF,MAIF,2,DEF,s,Avstängd GW30.,1213,2,0,1,23,0,0,0,6,0,0,0,7,1,6,131,42,56,10.9
-236,622896,Abdullah,Iqbal,Iqbal,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,2131,0,3,5,35,0,0,0,5,0,0,0,21,0,8,291,83,57,8.4
-237,623308,Max,Nielsen,Nielsen,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,1101,0,3,3,17,0,0,0,0,0,0,5,2,0,14,88,57,61,0.3
+235,111810,Tom,Pettersson,Pettersson,,14,2360,Mjällby AIF,MAIF,2,DEF,s,Avstängd GW30.,1213,2,0,1,23,0,0,0,6,0,0,0,7,1,6,131,42,56,10.8
+236,622896,Abdullah,Iqbal,Iqbal,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,2160,0,3,5,35,0,0,0,6,0,0,0,21,0,8,292,83,57,8.3
+237,623308,Max,Nielsen,Nielsen,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,1162,0,3,3,19,0,0,0,0,0,0,5,2,0,15,93,58,61,0.3
 238,652495,Christian,Tchouante,Tchouante,,14,2360,Mjällby AIF,MAIF,2,DEF,u,Utlånad till FK Železničar Pančevo.,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,1,54,0.0
-239,535553,Ludvig,Svanberg,Svanberg,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,424,1,0,1,11,0,0,0,0,0,0,0,2,0,1,40,22,53,0.3
+239,535553,Ludvig,Svanberg,Svanberg,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,485,1,0,1,13,0,0,0,1,0,0,0,3,0,1,50,23,53,0.3
 240,467186,Tony,Miettinen,Miettinen,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,1831,1,2,5,26,0,0,0,8,0,0,0,15,1,3,219,76,52,1.6
-241,587636,Ludvig,Tidstrand,Tidstrand,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,743,0,0,2,10,0,0,0,3,0,0,1,6,0,5,96,37,53,0.2
-242,608227,Elliot,Stroud,Stroud,,14,2360,Mjällby AIF,MAIF,3,MID,u,Har lämnat klubben.,809,3,1,4,10,0,0,0,0,0,0,8,11,0,18,117,60,107,15.0
+241,587636,Ludvig,Tidstrand,Tidstrand,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,833,0,0,2,12,0,0,0,3,0,0,1,8,0,5,112,40,53,0.2
+242,608227,Elliot,Stroud,Stroud,,14,2360,Mjällby AIF,MAIF,3,MID,u,Har lämnat klubben.,809,3,1,4,10,0,0,0,0,0,0,8,11,0,18,117,60,107,14.9
 243,465472,Jeppe,Kjær,Kjær,,14,2360,Mjällby AIF,MAIF,3,MID,a,,1457,3,3,3,29,0,0,0,6,0,0,12,1,0,33,110,73,75,1.3
-244,511610,Áki,Samuelsen,Samuelsen,,14,2360,Mjällby AIF,MAIF,3,MID,a,,1156,2,4,2,17,0,0,0,3,0,0,6,1,0,25,85,57,74,0.7
-245,608213,Villiam,Granath,Granath,,14,2360,Mjällby AIF,MAIF,3,MID,a,,2005,2,2,4,37,0,0,0,2,0,0,6,12,0,20,229,84,60,4.6
+244,511610,Áki,Samuelsen,Samuelsen,,14,2360,Mjällby AIF,MAIF,3,MID,a,,1242,2,4,2,19,0,0,0,3,0,0,6,1,0,25,86,59,74,0.7
+245,608213,Villiam,Granath,Granath,,14,2360,Mjällby AIF,MAIF,3,MID,a,,2095,2,2,4,39,0,0,0,2,0,0,6,13,0,20,242,87,60,4.6
 246,617627,Bork,Bang-Kittilsen,Bang,,14,2360,Mjällby AIF,MAIF,3,MID,u,Har lämnat klubben.,144,0,0,0,1,0,0,0,0,0,0,0,0,0,0,10,7,59,0.1
 247,570527,Ludwig,Malachowski Thorell,Malachowski Thorell,,14,2360,Mjällby AIF,MAIF,3,MID,u,Har lämnat klubben.,646,1,2,3,8,0,0,0,0,0,0,5,3,1,14,59,39,59,0.5
 248,506236,Viktor,Gustafson,Gustafson,,14,2360,Mjällby AIF,MAIF,3,MID,a,,1648,0,1,4,26,0,0,0,5,0,0,6,4,0,18,149,53,58,1.5
-249,685600,Måns,Isaksson,Isaksson,,14,2360,Mjällby AIF,MAIF,3,MID,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
-250,169222,Jesper,Gustavsson,Gustavsson,,14,2360,Mjällby AIF,MAIF,3,MID,a,,2356,0,2,5,41,0,0,0,7,0,0,4,11,0,17,232,72,44,3.9
-251,665524,Romeo,Leandersson,Leandersson,,14,2360,Mjällby AIF,MAIF,3,MID,a,,401,0,0,0,9,0,0,0,2,0,0,0,0,0,2,33,13,43,0.2
-252,695386,Olle,Lindberg,Lindberg,,14,2360,Mjällby AIF,MAIF,3,MID,a,,648,3,1,1,13,0,0,0,1,0,0,4,0,1,13,42,44,40,4.4
+249,685600,Måns,Isaksson,Isaksson,,14,2360,Mjällby AIF,MAIF,3,MID,i,Skadad.,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,54,0.0
+250,169222,Jesper,Gustavsson,Gustavsson,,14,2360,Mjällby AIF,MAIF,3,MID,a,,2417,0,2,5,43,0,0,0,7,0,0,4,11,0,17,234,74,44,3.9
+251,665524,Romeo,Leandersson,Leandersson,,14,2360,Mjällby AIF,MAIF,3,MID,a,,491,0,0,0,11,0,0,0,2,0,0,0,0,0,2,42,15,43,0.2
+252,695386,Olle,Lindberg,Lindberg,,14,2360,Mjällby AIF,MAIF,3,MID,a,,723,3,1,1,15,0,0,0,1,0,0,4,0,1,13,46,46,40,4.5
 253,648174,Abdoulie,Manneh,Manneh,,14,2360,Mjällby AIF,MAIF,4,FWD,u,Utlånad till Cercle Brugge KSV.,799,2,3,2,14,0,0,0,0,0,0,5,0,0,13,49,43,73,6.7
-254,483378,Jacob,Bergström,Bergström,,14,2360,Mjällby AIF,MAIF,4,FWD,a,,2334,10,0,4,42,0,0,0,3,0,0,1,0,2,16,89,104,62,19.3
-255,241641,Tim,Rönning,Rönning,,15,466,Halmstads BK,HBK,1,GK,a,,2520,0,0,3,50,0,1,0,1,0,105,0,0,0,2,301,98,45,3.8
+254,483378,Jacob,Bergström,Bergström,,14,2360,Mjällby AIF,MAIF,4,FWD,a,,2334,10,0,4,42,0,0,0,3,0,0,1,0,2,16,89,104,62,18.8
+255,241641,Tim,Rönning,Rönning,,15,466,Halmstads BK,HBK,1,GK,a,,2610,0,0,3,51,0,1,0,1,0,105,0,0,0,2,304,100,45,4.8
 256,596778,William,Lykke,Lykke,,15,466,Halmstads BK,HBK,1,GK,u,Har lämnat klubben.,90,0,0,0,2,0,0,0,0,0,6,0,0,0,0,15,4,45,0.1
-257,231167,Rami,Kaib,Kaib,,15,466,Halmstads BK,HBK,2,DEF,a,,2040,0,2,3,41,0,0,0,8,0,0,10,14,0,28,238,70,54,0.4
+257,231167,Rami,Kaib,Kaib,,15,466,Halmstads BK,HBK,2,DEF,a,,2041,0,2,3,41,0,0,0,8,0,0,10,14,0,28,238,71,54,0.4
 258,198254,Joel,Nilsson,J. Nilsson,,15,466,Halmstads BK,HBK,2,DEF,a,,11,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,1,52,0.1
-259,132016,Pascal,Gregor,Gregor,,15,466,Halmstads BK,HBK,2,DEF,a,,2515,1,0,3,50,1,0,0,2,0,0,0,22,0,5,320,75,47,0.6
+259,132016,Pascal,Gregor,Gregor,,15,466,Halmstads BK,HBK,2,DEF,a,,2605,1,0,3,51,1,0,0,2,0,0,0,23,0,6,334,78,47,0.8
 260,608929,Gustav,Friberg,Friberg,,15,466,Halmstads BK,HBK,2,DEF,u,Har lämnat klubben.,198,0,0,0,7,0,0,0,1,0,0,0,0,0,1,18,2,43,0.1
-261,241638,Filip,Schyberg,Schyberg,,15,466,Halmstads BK,HBK,2,DEF,a,,85,0,0,0,3,0,0,0,1,0,0,0,1,0,0,18,7,40,2.3
-262,506216,André,Boman,Boman,,15,466,Halmstads BK,HBK,2,DEF,a,,2463,0,1,3,49,0,0,0,1,1,0,7,22,0,25,293,78,43,1.1
-263,532049,Erko,Tõugjas,Tõugjas,,15,466,Halmstads BK,HBK,2,DEF,a,,1743,0,0,2,36,0,0,0,2,0,0,1,14,0,4,212,51,42,0.3
+261,241638,Filip,Schyberg,Schyberg,,15,466,Halmstads BK,HBK,2,DEF,a,,86,0,0,0,3,0,0,0,1,0,0,0,1,0,0,18,8,40,2.3
+262,506216,André,Boman,Boman,,15,466,Halmstads BK,HBK,2,DEF,a,,2553,1,1,3,50,0,0,0,1,1,0,8,24,1,27,309,90,43,2.4
+263,532049,Erko,Tõugjas,Tõugjas,,15,466,Halmstads BK,HBK,2,DEF,a,,1833,0,0,2,37,0,0,0,2,0,0,1,14,0,4,219,53,42,0.3
 264,608216,Gabriel,Wallentin,Wallentin,,15,466,Halmstads BK,HBK,2,DEF,a,,1374,0,1,1,26,0,0,0,2,0,0,1,13,0,7,186,42,38,11.2
-265,728601,Hjalmar,Åberg,Åberg,,15,466,Halmstads BK,HBK,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.7
+265,728601,Hjalmar,Åberg,Åberg,,15,466,Halmstads BK,HBK,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.8
 266,530685,Otso,Liimatta,Liimatta,,3,3056,IK Sirius,IKS,3,MID,a,,507,4,0,0,10,0,0,0,2,0,0,1,1,0,9,58,37,58,0.7
-267,570830,Hussein,Carneil,Carneil,,15,466,Halmstads BK,HBK,3,MID,a,,2015,4,4,4,40,0,0,0,2,0,0,9,7,1,29,185,102,54,0.5
-268,696893,Oliver,Kapsimalis,Kapsimalis,,15,466,Halmstads BK,HBK,3,MID,a,,1008,0,0,1,19,0,0,0,1,0,0,3,7,0,12,135,42,53,0.1
+267,570830,Hussein,Carneil,Carneil,,15,466,Halmstads BK,HBK,3,MID,a,,2103,4,4,4,41,0,0,0,2,0,0,10,7,1,31,193,105,54,2.3
+268,696893,Oliver,Kapsimalis,Kapsimalis,,15,466,Halmstads BK,HBK,3,MID,a,,1098,0,0,1,20,0,0,0,1,0,0,4,8,0,14,147,46,53,0.1
 269,690381,Marvin,Illary,Illary,,15,466,Halmstads BK,HBK,3,MID,a,,963,1,3,2,18,0,0,0,0,0,0,5,3,1,16,99,57,50,0.1
-270,492947,Rocco,Ascone,Ascone,,15,466,Halmstads BK,HBK,3,MID,a,,2179,5,1,4,45,0,0,0,5,0,0,17,15,2,44,251,112,51,2.2
-271,193201,Niilo,Mäenpää,Mäenpää,,15,466,Halmstads BK,HBK,3,MID,a,,592,0,0,1,8,0,0,0,2,0,0,5,4,0,10,73,27,48,0.1
-272,96133,Joel,Allansson,Allansson,,15,466,Halmstads BK,HBK,3,MID,a,,2342,1,2,2,49,0,0,0,1,0,0,13,11,0,39,228,89,47,1.1
-273,484402,Aleksander,Damnjanovic Nilsson,Damnjanovic Nilsson,,15,466,Halmstads BK,HBK,3,MID,a,,395,0,0,0,6,0,0,0,2,0,0,0,1,0,1,42,13,43,0.1
+270,492947,Rocco,Ascone,Ascone,,15,466,Halmstads BK,HBK,3,MID,a,,2267,5,2,4,46,0,0,0,5,0,0,18,15,2,46,259,118,51,3.0
+271,193201,Niilo,Mäenpää,Mäenpää,,15,466,Halmstads BK,HBK,3,MID,a,,598,0,0,1,8,0,0,0,2,0,0,5,4,0,10,73,28,48,0.1
+272,96133,Joel,Allansson,Allansson,,15,466,Halmstads BK,HBK,3,MID,a,,2426,1,2,2,50,0,0,0,1,0,0,13,11,0,39,236,91,47,1.2
+273,484402,Aleksander,Damnjanovic Nilsson,Damnjanovic Nilsson,,15,466,Halmstads BK,HBK,3,MID,a,,396,0,0,0,6,0,0,0,2,0,0,0,1,0,1,42,14,43,0.1
 274,651851,Måns,Andersson,Andersson,,15,466,Halmstads BK,HBK,3,MID,u,Utlånad till Laholms FK.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 275,650970,Vincent,Johansson,V. Johansson,,15,466,Halmstads BK,HBK,3,MID,a,,32,0,0,0,1,0,0,0,0,0,0,0,0,0,0,5,2,43,0.1
 276,728623,Daniel,Koffi,Koffi,,15,466,Halmstads BK,HBK,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.1
-277,548961,Omar,Faraj,Faraj,,15,466,Halmstads BK,HBK,4,FWD,a,,1603,5,1,3,37,0,0,0,1,0,0,3,1,0,13,79,75,61,3.1
+277,548961,Omar,Faraj,Faraj,,15,466,Halmstads BK,HBK,4,FWD,a,,1686,6,1,3,38,0,0,0,1,0,0,3,1,0,14,81,82,61,3.9
 278,552770,Emmanuel,Yeboah,Yeboah,,15,466,Halmstads BK,HBK,4,FWD,u,Har lämnat klubben.,59,0,0,0,2,0,0,0,0,0,0,0,0,0,1,9,3,52,0.4
-279,697477,Malte,Persson,Persson,,15,466,Halmstads BK,HBK,4,FWD,a,,721,1,2,0,12,0,0,0,0,0,0,2,0,1,10,26,46,47,0.8
-280,675122,Ludvig,Arvidsson,Arvidsson,,15,466,Halmstads BK,HBK,4,FWD,a,,1834,2,5,2,40,0,0,0,0,0,0,5,0,1,19,102,78,44,17.0
-281,160252,Matvei,Igonen,Igonen,,16,2961,Degerfors IF,DEG,1,GK,a,,2610,0,1,4,48,0,0,0,2,0,105,0,0,0,1,292,104,45,13.6
+279,697477,Malte,Persson,Persson,,15,466,Halmstads BK,HBK,4,FWD,a,,727,1,2,0,12,0,0,0,0,0,0,2,0,1,10,26,47,47,0.8
+280,675122,Ludvig,Arvidsson,Arvidsson,,15,466,Halmstads BK,HBK,4,FWD,a,,1924,2,5,2,41,0,0,0,0,0,0,5,0,1,20,108,80,44,17.2
+281,160252,Matvei,Igonen,Igonen,,16,2961,Degerfors IF,DEG,1,GK,a,,2700,0,1,4,50,0,0,0,2,0,110,0,0,0,1,304,107,45,13.7
 282,479367,Wille,Jakobsson,Jakobsson,,16,2961,Degerfors IF,DEG,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,5.4
-283,548898,Rasmus,Forsell,Forsell,,16,2961,Degerfors IF,DEG,1,GK,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,18.3
+283,548898,Rasmus,Forsell,Forsell,,16,2961,Degerfors IF,DEG,1,GK,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,18.1
 284,224856,Daniel,Sundgren,Sundgren,,16,2961,Degerfors IF,DEG,2,DEF,s,Avstängd GW30.,1828,1,3,3,34,0,0,0,6,0,0,10,13,1,25,227,76,49,3.9
 285,157852,Sebastian,Ohlsson,S.Ohlsson (16),,16,2961,Degerfors IF,DEG,2,DEF,i,Skadad.,1923,1,0,2,35,0,0,0,3,0,0,0,20,0,10,269,63,50,0.7
 286,669318,Jesús,Hernández,Hernández,,16,2961,Degerfors IF,DEG,2,DEF,a,,69,0,0,0,3,0,0,0,0,0,0,0,0,0,1,6,2,42,0.1
 287,422015,Juhani,Pikkarainen,Pikkarainen,,16,2961,Degerfors IF,DEG,2,DEF,i,Knäskadad.,540,1,1,1,9,0,0,0,1,0,0,0,6,0,3,79,27,42,0.7
 288,177884,Sebastian,Ohlsson,S.Ohlsson (7),,16,2961,Degerfors IF,DEG,2,DEF,a,,385,0,0,0,13,0,0,0,0,0,0,0,2,0,1,54,12,43,0.1
 289,225241,Erik,Lindell,Lindell,,16,2961,Degerfors IF,DEG,2,DEF,u,Har lämnat klubben.,179,1,0,0,5,0,0,0,1,0,0,0,0,0,2,20,9,45,0.1
-290,423612,Mamadouba,Diaby,Diaby,,16,2961,Degerfors IF,DEG,2,DEF,u,Har lämnat klubben.,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,1,39,3.5
-291,473227,Nasiru,Moro,Moro,,16,2961,Degerfors IF,DEG,2,DEF,a,,499,1,0,1,9,0,0,0,1,0,0,0,6,0,0,81,25,38,1.7
-292,733470,Samba,Diatara,Diatara,,16,2961,Degerfors IF,DEG,2,DEF,a,,2009,1,1,4,35,0,0,0,5,0,0,4,16,0,17,264,76,45,0.9
+290,423612,Mamadouba,Diaby,Diaby,,16,2961,Degerfors IF,DEG,2,DEF,u,Har lämnat klubben.,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,1,39,3.4
+291,473227,Nasiru,Moro,Moro,,16,2961,Degerfors IF,DEG,2,DEF,a,,499,1,0,1,9,0,0,0,1,0,0,0,6,0,0,81,25,38,1.9
+292,733470,Samba,Diatara,Diatara,,16,2961,Degerfors IF,DEG,2,DEF,a,,2092,1,1,4,37,0,0,0,6,0,0,4,17,0,18,276,77,45,1.0
 293,625041,Marcus,Rafferty,Rafferty,,16,2961,Degerfors IF,DEG,3,MID,u,Har lämnat klubben.,865,2,0,1,14,0,0,0,1,0,0,4,1,0,13,46,35,58,2.9
-294,446351,Nahom,Girmai Netabay,Netabay,,16,2961,Degerfors IF,DEG,3,MID,a,,2101,2,4,2,41,0,0,0,5,0,0,11,7,0,31,187,85,53,1.5
-295,570756,Elias,Barsoum,Barsoum,,16,2961,Degerfors IF,DEG,3,MID,a,,1380,0,2,4,24,0,0,0,1,0,0,3,1,0,18,105,53,52,0.2
-296,248899,Ludvig,Fritzson,Fritzson,,16,2961,Degerfors IF,DEG,3,MID,a,,1773,2,1,1,33,0,0,0,5,0,0,2,3,1,11,139,60,47,0.3
-297,433888,Bilal,Hussein,Hussein,,16,2961,Degerfors IF,DEG,3,MID,a,,1642,0,1,3,30,0,0,0,1,0,0,6,12,0,17,183,62,49,0.2
-298,549091,Kazper,Karlsson,Karlsson,,16,2961,Degerfors IF,DEG,3,MID,a,,1623,0,0,3,27,0,0,0,3,0,0,0,13,0,4,203,52,44,0.6
+294,446351,Nahom,Girmai Netabay,Netabay,,16,2961,Degerfors IF,DEG,3,MID,a,,2191,2,4,2,43,0,0,0,6,0,0,13,7,0,37,192,88,53,1.5
+295,570756,Elias,Barsoum,Barsoum,,16,2961,Degerfors IF,DEG,3,MID,a,,1386,0,2,4,24,0,0,0,1,0,0,3,1,0,18,105,54,52,0.2
+296,248899,Ludvig,Fritzson,Fritzson,,16,2961,Degerfors IF,DEG,3,MID,a,,1863,2,1,1,35,0,0,0,5,0,0,2,3,1,12,147,62,47,0.3
+297,433888,Bilal,Hussein,Hussein,,16,2961,Degerfors IF,DEG,3,MID,a,,1732,0,1,3,32,0,0,0,1,0,0,7,12,0,19,192,65,49,0.2
+298,549091,Kazper,Karlsson,Karlsson,,16,2961,Degerfors IF,DEG,3,MID,a,,1713,0,0,3,29,0,0,0,4,0,0,0,15,0,5,219,55,44,0.6
 299,687915,Ziyad,Salifu,Salifu,,16,2961,Degerfors IF,DEG,3,MID,u,Utlånad till FC Rosengård.,10,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,42,0.1
 300,703864,Yiriyon,Gideon,Gideon,,16,2961,Degerfors IF,DEG,3,MID,s,Avstängd GW30.,1347,1,0,1,25,0,0,0,6,0,0,0,6,0,7,143,42,45,0.1
 301,731627,Alexander,Lindgren,Lindgren,,16,2961,Degerfors IF,DEG,3,MID,u,Utlånad till Nordic United FC.,58,0,0,0,3,0,0,0,1,0,0,0,0,0,2,2,2,45,0.0
-302,506069,Dijan,Vukojevic,Vukojevic,,16,2961,Degerfors IF,DEG,4,FWD,a,,1723,5,3,4,31,0,0,0,1,0,0,7,0,2,27,77,88,60,5.5
+302,506069,Dijan,Vukojevic,Vukojevic,,16,2961,Degerfors IF,DEG,4,FWD,a,,1813,5,3,4,33,0,0,0,2,0,0,7,0,2,27,82,89,60,6.2
 303,509193,Armann,Taranis,Taranis,,16,2961,Degerfors IF,DEG,4,FWD,a,,1195,3,0,1,22,0,0,0,2,0,0,1,0,1,12,67,50,53,0.2
 304,730835,Olle,Leonardsson,Leonardsson,,16,2961,Degerfors IF,DEG,4,FWD,u,Utlånad till FC Stockholm.,239,0,0,0,5,0,0,0,1,0,0,1,0,0,3,18,13,48,0.1
 305,82250,Davor,Blazevic,Blazevic,,21,2352,BP,BP,1,GK,a,,382,0,0,2,2,0,0,0,0,0,11,0,0,0,0,35,24,43,1.9
-306,666146,Leo,Cavallius,Cavallius,,21,2352,BP,BP,1,GK,a,,2227,0,1,3,45,1,1,0,2,0,90,0,0,0,3,249,84,46,5.2
+306,666146,Leo,Cavallius,Cavallius,,21,2352,BP,BP,1,GK,a,,2317,0,1,3,46,1,1,0,2,0,94,0,0,0,3,262,88,46,5.0
 307,446790,Alex,Timossi Andersson,Timossi Andersson,,21,2352,BP,BP,2,DEF,u,Har lämnat klubben.,810,1,0,1,14,0,0,0,3,0,0,2,5,0,6,92,27,59,4.3
-308,470078,Oliver,Zandén,Zandén,,21,2352,BP,BP,2,DEF,a,,2592,1,5,5,46,0,0,0,2,0,0,7,23,0,30,334,111,51,7.7
-309,561037,Andreas,Troelsen,Troelsen,,21,2352,BP,BP,2,DEF,a,,2591,3,0,5,47,0,0,0,2,0,1,1,13,0,9,261,91,46,1.6
-310,720708,Jordan,Simpson,Simpson,,21,2352,BP,BP,2,DEF,a,,1846,0,0,5,32,1,0,0,5,0,0,0,16,0,4,238,60,43,0.3
-311,442881,Simon,Strand,Strand,,21,2352,BP,BP,2,DEF,a,,2144,3,0,4,40,1,0,0,4,0,0,7,15,1,22,249,86,44,4.3
+308,470078,Oliver,Zandén,Zandén,,21,2352,BP,BP,2,DEF,a,,2592,1,5,5,46,0,0,0,2,0,0,7,23,0,30,334,111,51,6.8
+309,561037,Andreas,Troelsen,Troelsen,,21,2352,BP,BP,2,DEF,a,,2681,3,0,5,48,0,0,0,2,0,1,1,15,0,9,281,95,46,1.5
+310,720708,Jordan,Simpson,Simpson,,21,2352,BP,BP,2,DEF,a,,1936,0,0,5,33,1,0,0,5,0,0,0,17,0,4,252,63,43,0.3
+311,442881,Simon,Strand,Strand,,21,2352,BP,BP,2,DEF,a,,2226,3,0,4,41,1,0,0,4,0,0,7,16,1,23,259,89,44,4.2
 312,512252,Hlynur,Karlsson,Karlsson,,21,2352,BP,BP,2,DEF,u,Utlånad till Breiðablik.,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,43,0.1
-313,590160,Kaare,Barslund,Barslund,,21,2352,BP,BP,2,DEF,a,,1713,1,0,4,30,0,0,0,2,0,0,2,5,1,12,173,62,44,0.7
+313,590160,Kaare,Barslund,Barslund,,21,2352,BP,BP,2,DEF,a,,1803,1,0,4,31,0,0,0,2,0,0,2,5,1,12,180,64,44,0.6
 314,648532,Baba,Apiiga,Apiiga,,21,2352,BP,BP,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
 315,685396,Oskar,Cotton,Cotton,,21,2352,BP,BP,2,DEF,d,Utlånad till IK Oddevold. Kan spela för båda klubbarna.,1140,0,1,3,17,0,0,0,1,0,0,0,13,0,1,171,52,38,2.8
 316,641879,Emir,El Kathemi,El Kathemi,,21,2352,BP,BP,2,DEF,a,,17,0,0,0,1,0,0,0,0,0,0,1,0,0,2,2,2,39,0.4
 317,118237,Oliver,Berg,Berg,,21,2352,BP,BP,3,MID,a,,1798,3,5,3,29,0,0,1,5,0,0,10,1,0,32,100,80,71,1.4
-318,477689,Mads,Hansen,Hansen,,21,2352,BP,BP,3,MID,a,,2179,8,8,5,40,0,0,0,2,2,0,15,5,2,47,179,132,74,7.5
+318,477689,Mads,Hansen,Hansen,,21,2352,BP,BP,3,MID,a,,2269,9,8,5,41,0,0,0,2,2,0,17,7,2,51,195,143,74,6.7
 319,608223,Anton,Kurochkin,Kurochkin,,21,2352,BP,BP,3,MID,a,,921,4,3,4,21,0,0,0,0,0,0,1,5,1,10,86,68,53,0.2
 320,641715,Adam,Stroud,Stroud,,21,2352,BP,BP,3,MID,u,Utlånad till IFK Mariehamn.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.0
-321,570026,Rasmus,Örqvist,Örqvist,,21,2352,BP,BP,3,MID,a,,1373,0,3,3,22,0,0,0,0,0,0,2,10,0,12,180,58,49,0.0
+321,570026,Rasmus,Örqvist,Örqvist,,21,2352,BP,BP,3,MID,a,,1455,0,3,3,23,0,0,0,0,0,0,3,10,0,14,185,61,49,0.0
 322,685398,Sion,Oppong,Oppong,,21,2352,BP,BP,3,MID,u,Har lämnat klubben.,927,2,1,2,15,0,0,0,0,0,0,0,0,1,8,44,40,50,0.1
-323,428014,Kevin,Ackermann,Ackermann,,4,244,IFK Göteborg,GBG,3,MID,a,,1039,1,0,3,17,0,0,0,2,0,0,0,12,0,6,145,45,43,2.6
-324,78217,Serge-Junior,Martinsson Ngouali,Martinsson,,21,2352,BP,BP,3,MID,a,,113,0,0,0,2,0,0,0,2,0,0,0,0,0,1,20,8,41,0.4
-325,648853,Charlie,Nildén,Nildén,,3,3056,IK Sirius,IKS,3,MID,a,,676,0,0,3,10,0,0,0,2,0,0,0,1,0,5,64,27,43,0.2
+323,428014,Kevin,Ackermann,Ackermann,,4,244,IFK Göteborg,GBG,3,MID,a,,1118,1,0,4,17,0,0,0,2,0,0,0,12,0,7,154,48,43,2.7
+324,78217,Serge-Junior,Martinsson Ngouali,Martinsson,,21,2352,BP,BP,3,MID,a,,120,0,0,0,2,0,0,0,2,0,0,0,0,0,1,25,9,41,0.4
+325,648853,Charlie,Nildén,Nildén,,3,3056,IK Sirius,IKS,3,MID,a,,708,0,0,3,10,0,0,0,2,0,0,0,1,0,5,67,28,43,0.2
 326,632701,Issiaga,Camara,Camara,,21,2352,BP,BP,3,MID,u,Har lämnat klubben.,16,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,2,43,0.1
-327,551401,Lukas,Björklund,Björklund,,21,2352,BP,BP,3,MID,a,,1133,3,0,3,24,0,0,0,4,0,0,2,1,1,8,90,53,45,1.0
-328,655970,Kamilcan,Sever,Sever,,21,2352,BP,BP,4,FWD,a,,589,3,2,1,12,0,0,0,1,0,0,0,0,0,4,15,41,52,0.3
+327,551401,Lukas,Björklund,Björklund,,21,2352,BP,BP,3,MID,a,,1223,3,0,3,25,0,0,0,4,0,0,4,1,1,12,97,57,45,1.0
+328,655970,Kamilcan,Sever,Sever,,21,2352,BP,BP,4,FWD,a,,679,3,2,1,13,0,0,0,2,0,0,1,0,0,6,19,43,52,0.3
 329,711433,Courage,Otokwefor,Otokwefor,,21,2352,BP,BP,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0.1
 330,663508,Elton,Hedström,Hedström,,21,2352,BP,BP,4,FWD,u,Utlånad till Ljungskile SK.,176,0,0,1,2,0,0,0,0,0,0,0,0,0,0,9,6,42,0.8
 331,693166,David,Isso,Isso,,21,2352,BP,BP,4,FWD,a,,722,1,3,2,13,0,0,0,0,0,0,2,0,0,8,29,38,50,1.1
-332,657792,Evans,Botchway,Botchway,,21,2352,BP,BP,4,FWD,i,Skadad.,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,42,0.4
+332,657792,Evans,Botchway,Botchway,,21,2352,BP,BP,4,FWD,i,Skadad.,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,42,0.4
 333,421640,Mathias,Nilsson,Nilsson,,25,417,Örgryte IS,ÖIS,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,1.6
-334,587639,Alex,Rahm,Rahm,,25,417,Örgryte IS,ÖIS,1,GK,a,,180,0,0,1,2,0,1,0,1,0,11,0,0,0,0,13,17,40,2.2
-335,565487,Hampus,Gustafsson,Gustafsson,,25,417,Örgryte IS,ÖIS,1,GK,a,,2430,0,0,3,60,1,0,0,0,0,103,0,0,0,2,254,77,45,3.4
+334,587639,Alex,Rahm,Rahm,,25,417,Örgryte IS,ÖIS,1,GK,a,,270,0,0,2,2,0,1,0,1,0,16,0,0,0,0,26,26,40,2.6
+335,565487,Hampus,Gustafsson,Gustafsson,,25,417,Örgryte IS,ÖIS,1,GK,a,,2430,0,0,3,60,1,0,0,0,0,103,0,0,0,2,254,77,45,3.3
 336,624620,Michael,Parker,Parker,,25,417,Örgryte IS,ÖIS,2,DEF,a,,1510,0,1,2,38,0,0,0,2,0,0,1,7,0,12,168,43,47,0.6
-337,531784,Christoffer,Styffe,Styffe,,25,417,Örgryte IS,ÖIS,2,DEF,a,,2116,2,1,4,51,0,0,0,2,0,1,0,24,0,9,318,82,42,2.4
-338,61812,Mikael,Dyrestam,Dyrestam,,25,417,Örgryte IS,ÖIS,2,DEF,a,,2338,1,2,4,53,0,0,0,2,0,0,1,32,0,6,369,90,43,4.5
-339,164593,Anton,Andreasson,Andreasson,,25,417,Örgryte IS,ÖIS,2,DEF,a,,1385,3,0,2,37,0,0,0,1,0,0,2,0,1,11,125,56,42,3.9
+337,531784,Christoffer,Styffe,Styffe,,25,417,Örgryte IS,ÖIS,2,DEF,a,,2182,2,1,5,51,0,0,0,2,0,1,0,24,0,9,327,88,42,2.4
+338,61812,Mikael,Dyrestam,Dyrestam,,25,417,Örgryte IS,ÖIS,2,DEF,a,,2428,1,2,5,53,0,0,0,2,0,0,1,34,0,6,386,98,44,4.9
+339,164593,Anton,Andreasson,Andreasson,,25,417,Örgryte IS,ÖIS,2,DEF,a,,1451,3,0,3,37,0,0,0,1,0,0,2,0,1,11,128,62,42,3.9
 340,570081,William,Svensson,Svensson,,25,417,Örgryte IS,ÖIS,2,DEF,i,Skadad.,333,0,0,1,5,0,0,0,0,0,0,0,1,0,1,43,17,43,0.1
 341,570078,Hampus,Dahlqvist,Dahlqvist,,25,417,Örgryte IS,ÖIS,2,DEF,a,,130,0,0,0,8,0,0,0,0,0,0,0,0,0,0,15,4,43,0.1
-342,106936,Jonathan,Azulay,Azulay,,25,417,Örgryte IS,ÖIS,2,DEF,a,,157,0,0,0,7,0,0,0,0,0,0,0,1,0,1,22,6,42,0.1
-343,548847,Sebastian,Lagerlund,Lagerlund,,25,417,Örgryte IS,ÖIS,2,DEF,a,,1617,2,0,3,32,0,0,0,5,0,0,2,19,1,8,253,67,40,2.7
+342,106936,Jonathan,Azulay,Azulay,,25,417,Örgryte IS,ÖIS,2,DEF,a,,180,0,0,0,7,0,0,0,0,0,0,0,1,0,1,27,7,42,0.1
+343,548847,Sebastian,Lagerlund,Lagerlund,,25,417,Örgryte IS,ÖIS,2,DEF,a,,1707,2,0,4,32,0,0,0,5,0,0,2,21,1,9,276,75,40,3.0
 344,720788,Love,Kyhlén,Kyhlén,,25,417,Örgryte IS,ÖIS,2,DEF,u,Utlånad till Qviding.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.4
-345,61778,Tobias,Sana,Sana,,25,417,Örgryte IS,ÖIS,3,MID,a,,2467,6,7,3,57,0,0,0,4,0,0,17,0,0,50,116,123,62,3.1
-346,447575,Rasmus,Alm,Alm,,25,417,Örgryte IS,ÖIS,3,MID,a,,154,0,0,0,3,0,0,0,1,0,0,1,0,0,3,19,6,58,0.1
-347,720682,Benjamin,Laturnus,Laturnus,,25,417,Örgryte IS,ÖIS,3,MID,a,,2150,1,1,3,52,0,0,0,4,0,0,3,19,0,14,287,81,45,0.8
-348,157851,Daniel,Paulson,Paulson,,25,417,Örgryte IS,ÖIS,3,MID,a,,2153,2,0,3,52,0,0,0,2,1,0,4,12,0,14,212,76,44,0.3
-349,565482,Charlie,Vindehall,Vindehall,,25,417,Örgryte IS,ÖIS,3,MID,a,,458,0,1,0,13,0,0,0,0,0,0,1,3,0,5,70,23,44,0.0
-350,218339,Owen,Parker-Price,Parker-Price,,25,417,Örgryte IS,ÖIS,3,MID,a,,2307,0,6,4,52,1,0,0,3,0,0,10,19,0,34,289,100,46,3.4
+345,61778,Tobias,Sana,Sana,,25,417,Örgryte IS,ÖIS,3,MID,a,,2548,7,8,4,57,0,0,0,4,0,0,18,0,1,52,118,136,62,3.9
+346,447575,Rasmus,Alm,Alm,,25,417,Örgryte IS,ÖIS,3,MID,a,,214,0,0,1,3,0,0,0,1,0,0,1,0,0,3,21,9,58,0.1
+347,720682,Benjamin,Laturnus,Laturnus,,25,417,Örgryte IS,ÖIS,3,MID,a,,2240,1,1,4,52,0,0,0,5,0,0,3,20,0,14,301,84,45,0.7
+348,157851,Daniel,Paulson,Paulson,,25,417,Örgryte IS,ÖIS,3,MID,a,,2243,2,0,4,52,0,0,0,3,1,0,4,14,0,14,232,80,44,0.3
+349,565482,Charlie,Vindehall,Vindehall,,25,417,Örgryte IS,ÖIS,3,MID,a,,466,0,1,0,13,0,0,0,0,0,0,1,3,0,5,72,24,44,0.0
+350,218339,Owen,Parker-Price,Parker-Price,,25,417,Örgryte IS,ÖIS,3,MID,a,,2397,0,6,5,52,1,0,0,3,0,0,10,21,0,35,305,105,47,3.4
 351,570076,Aydarus,Abukar,Abukar,,25,417,Örgryte IS,ÖIS,3,MID,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 352,720789,Marlon,Ebietomere,Ebietomere,,25,417,Örgryte IS,ÖIS,3,MID,a,,204,0,0,0,8,0,0,0,1,0,0,0,0,0,0,22,11,42,0.1
-353,565492,William,Kenndal,Kenndal,,25,417,Örgryte IS,ÖIS,3,MID,a,,219,0,0,1,3,0,0,0,2,0,0,1,2,0,2,34,13,39,6.7
+353,565492,William,Kenndal,Kenndal,,25,417,Örgryte IS,ÖIS,3,MID,a,,219,0,0,1,3,0,0,0,2,0,0,1,2,0,2,34,13,38,6.8
 354,445539,Noah,Christoffersson,Christoffersson,,25,417,Örgryte IS,ÖIS,4,FWD,u,Har lämnat klubben.,1335,8,3,2,31,0,0,0,0,0,0,2,0,2,10,43,85,61,2.7
-355,685390,William,Hofvander,Hofvander,,25,417,Örgryte IS,ÖIS,4,FWD,a,,1764,3,5,5,41,0,0,0,3,0,0,8,1,0,24,104,82,54,2.0
+355,685390,William,Hofvander,Hofvander,,25,417,Örgryte IS,ÖIS,4,FWD,a,,1793,3,6,5,41,0,0,0,3,0,0,9,1,0,26,109,87,54,2.0
 356,731191,Jerome,Tibbling Ugwo,Tibbling Ugwo,,25,417,Örgryte IS,ÖIS,4,FWD,a,,669,3,1,1,21,0,0,0,4,0,0,1,0,0,5,32,39,47,0.9
-357,687920,Liam,Andersson,Andersson,,25,417,Örgryte IS,ÖIS,4,FWD,a,,369,1,0,1,7,0,0,0,0,0,0,0,0,0,0,12,18,44,0.3
-358,230566,Anton,Fagerström,Fagerström,,29,6211,Västerås SK,VSK,1,GK,a,,360,0,0,3,3,0,0,0,0,0,19,0,0,0,0,45,29,43,0.8
-359,695365,Elis,Jäger,Jäger,,29,6211,Västerås SK,VSK,1,GK,a,,2250,0,0,8,38,0,1,0,1,1,80,0,0,0,0,180,103,48,8.9
+357,687920,Liam,Andersson,Andersson,,25,417,Örgryte IS,ÖIS,4,FWD,a,,377,1,0,1,7,0,0,0,1,0,0,0,0,0,0,14,18,44,0.3
+358,230566,Anton,Fagerström,Fagerström,,29,6211,Västerås SK,VSK,1,GK,a,,450,0,0,4,3,0,0,0,0,0,25,0,0,0,0,58,39,43,0.9
+359,695365,Elis,Jäger,Jäger,,29,6211,Västerås SK,VSK,1,GK,i,Skadad.,2250,0,0,8,38,0,1,0,1,1,80,0,0,0,0,180,103,48,8.1
 360,570545,André,Bernardini,Bernardini,,29,6211,Västerås SK,VSK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,3.5
-361,501560,Simon,Gefvert,Gefvert,,29,6211,Västerås SK,VSK,2,DEF,a,,2604,1,4,11,41,0,0,0,1,0,0,10,13,0,32,274,128,54,11.1
+361,501560,Simon,Gefvert,Gefvert,,29,6211,Västerås SK,VSK,2,DEF,a,,2694,1,4,12,41,0,0,0,1,0,0,10,14,0,32,284,135,54,10.2
 362,189743,Victor,Wernersson,Wernersson,,29,6211,Västerås SK,VSK,2,DEF,a,,943,0,0,1,17,0,0,0,3,0,0,0,4,0,3,127,29,44,0.3
-363,692744,Philip,Bonde,Bonde,,29,6211,Västerås SK,VSK,2,DEF,a,,2264,2,1,10,34,0,0,0,1,0,0,1,19,1,8,291,117,46,2.9
+363,692744,Philip,Bonde,Bonde,,29,6211,Västerås SK,VSK,2,DEF,a,,2354,2,1,11,34,0,0,0,1,0,0,1,20,1,8,304,124,46,2.8
 364,441668,Frédéric,Nsabiyumva,Nsabiyumva,,29,6211,Västerås SK,VSK,2,DEF,a,,863,2,0,2,16,0,0,0,1,0,0,0,15,1,0,181,52,43,1.9
-365,610401,Marcus,Baggesen,Baggesen,,29,6211,Västerås SK,VSK,2,DEF,a,,989,2,5,4,24,0,0,0,1,0,0,7,4,0,17,114,77,44,5.9
-366,644620,Herman,Magnusson,H. Magnusson,,29,6211,Västerås SK,VSK,2,DEF,a,,2490,1,0,11,40,0,0,0,3,0,0,0,38,0,9,418,127,47,31.7
-367,673065,Jack,Tagesson,Tagesson,,29,6211,Västerås SK,VSK,2,DEF,a,,828,0,0,4,7,0,0,0,0,0,0,0,6,0,2,112,46,39,1.4
+365,610401,Marcus,Baggesen,Baggesen,,29,6211,Västerås SK,VSK,2,DEF,a,,1016,2,5,4,24,0,0,0,1,0,0,7,4,0,17,116,78,44,5.8
+366,644620,Herman,Magnusson,H. Magnusson,,29,6211,Västerås SK,VSK,2,DEF,a,,2580,1,0,12,40,0,0,0,3,0,0,0,40,0,10,436,135,46,30.5
+367,673065,Jack,Tagesson,Tagesson,,29,6211,Västerås SK,VSK,2,DEF,a,,902,0,0,5,7,0,0,0,0,0,0,0,7,0,2,122,53,39,1.5
 368,731635,Melvin,Ljungqvist,Ljungqvist,,29,6211,Västerås SK,VSK,2,DEF,a,,103,0,0,0,2,0,0,0,0,0,0,0,0,0,0,9,10,40,0.4
-369,624708,Liiban,Abadid,Abadid,,29,6211,Västerås SK,VSK,2,DEF,n,Utlånad till Nordic United FC t.o.m. 31 juli.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
+369,624708,Liiban,Abadid,Abadid,,29,6211,Västerås SK,VSK,2,DEF,n,Utlånad till Nordic United FC t.o.m. 31 juli.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
 370,665588,Leonardo,Bark,Bark,,29,6211,Västerås SK,VSK,2,DEF,a,,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,2,39,0.8
-371,693500,Axel,Taonsa,Taonsa,,29,6211,Västerås SK,VSK,3,MID,a,,2085,10,3,11,30,0,0,1,3,0,0,11,8,4,34,174,137,61,11.2
-372,157795,Jonathan,Ring,Ring,,29,6211,Västerås SK,VSK,3,MID,a,,521,0,1,2,12,0,0,0,0,1,0,4,2,0,13,67,26,52,0.3
-373,660509,Karl,Gunnarsson,Gunnarsson,,29,6211,Västerås SK,VSK,3,MID,a,,1410,2,3,6,25,0,0,0,3,0,0,6,2,0,18,109,71,49,0.4
+371,693500,Axel,Taonsa,Taonsa,,29,6211,Västerås SK,VSK,3,MID,a,,2175,11,3,12,30,0,0,1,3,0,0,11,8,5,35,183,146,61,9.8
+372,157795,Jonathan,Ring,Ring,,29,6211,Västerås SK,VSK,3,MID,a,,548,0,1,2,12,0,0,0,0,1,0,4,2,0,14,72,27,52,0.3
+373,660509,Karl,Gunnarsson,Gunnarsson,,29,6211,Västerås SK,VSK,3,MID,a,,1472,2,3,7,25,0,0,0,4,0,0,6,2,0,18,115,73,49,0.4
 374,479613,Ismet,Lushaku,Lushaku,,29,6211,Västerås SK,VSK,3,MID,a,,977,1,4,4,17,0,0,0,1,0,0,6,7,0,15,120,60,49,0.5
 375,570463,Lucas,Sibelius,Sibelius,,29,6211,Västerås SK,VSK,3,MID,u,Utlånad till Varbergs BoIS.,6,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,48,0.0
-376,592519,Mamadou,Diagne,Diagne,,29,6211,Västerås SK,VSK,3,MID,a,,2512,1,1,12,37,0,0,0,2,0,0,5,20,1,28,297,101,50,1.0
-377,588947,Mattias,Hellisdal,Hellisdal,,29,6211,Västerås SK,VSK,3,MID,a,,1192,1,3,7,15,0,0,0,2,0,0,2,4,0,14,117,63,44,0.3
-378,652991,Jens,Magnusson,J. Magnusson,,29,6211,Västerås SK,VSK,3,MID,a,,1303,4,4,6,17,0,0,0,2,0,0,10,1,1,30,69,84,45,1.0
+376,592519,Mamadou,Diagne,Diagne,,29,6211,Västerås SK,VSK,3,MID,a,,2602,1,1,13,37,0,0,0,2,0,0,5,21,1,28,310,105,50,1.0
+377,588947,Mattias,Hellisdal,Hellisdal,,29,6211,Västerås SK,VSK,3,MID,a,,1254,1,3,8,15,0,0,0,2,0,0,2,4,0,14,122,66,44,0.3
+378,652991,Jens,Magnusson,J. Magnusson,,29,6211,Västerås SK,VSK,3,MID,a,,1393,4,5,7,17,0,0,0,2,0,0,11,1,1,33,75,91,45,1.0
 379,586601,Mikkel,Ladefoged,Ladefoged,,29,6211,Västerås SK,VSK,4,FWD,u,Har lämnat klubben.,1082,9,3,3,23,0,0,1,4,0,0,3,0,2,10,59,79,65,8.0
 380,707272,Moussa,Diallo,Diallo,,29,6211,Västerås SK,VSK,4,FWD,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,1.7
 381,531037,Abdelrahman,Boudah,Boudah,,29,6211,Västerås SK,VSK,4,FWD,a,,1181,1,4,4,17,0,0,1,2,0,0,8,2,0,29,90,55,57,4.2
-382,523952,Mergim,Krasniqi,Krasniqi,,30,670,GAIS,GAIS,1,GK,a,,2055,0,0,9,21,0,0,0,0,0,64,0,0,0,2,224,110,55,7.4
+382,523952,Mergim,Krasniqi,Krasniqi,,30,670,GAIS,GAIS,1,GK,a,,2145,0,0,9,22,0,0,0,0,0,64,0,0,0,2,233,112,55,7.2
 383,615312,Kees,Sims,Sims,,30,670,GAIS,GAIS,1,GK,u,Utlånad till FK Haugesund.,180,0,0,0,4,0,0,0,0,0,5,0,0,0,1,28,4,48,0.6
 384,601364,Andreas,Hermansen,Hermansen,,30,670,GAIS,GAIS,1,GK,a,,374,0,0,2,4,0,0,0,0,0,16,0,0,0,0,49,23,48,0.3
-385,647468,Robin,Wendin Thomasson,Wendin Thomasson,,30,670,GAIS,GAIS,2,DEF,a,,967,1,1,2,14,0,0,0,4,0,0,3,3,0,15,103,44,54,0.3
-386,446356,August,Wängberg,Wängberg,,30,670,GAIS,GAIS,2,DEF,a,,1976,0,2,8,19,0,0,0,2,0,0,3,18,0,16,233,97,52,13.4
-387,479749,Oskar,Ågren,Ågren,,30,670,GAIS,GAIS,2,DEF,a,,1858,0,0,8,22,0,0,0,4,1,0,0,18,0,5,261,81,55,2.2
-388,548963,Robin,Frej,Frej,,30,670,GAIS,GAIS,2,DEF,a,,1785,0,2,5,25,0,0,0,3,0,0,2,19,0,11,248,81,51,3.8
-389,437691,Matteo,de Brienne,de Brienne,,30,670,GAIS,GAIS,2,DEF,a,,1870,0,2,9,17,0,0,0,3,0,0,6,19,0,23,273,107,54,4.8
-390,591975,Anes,Cardaklija,Cardaklija,,30,670,GAIS,GAIS,2,DEF,a,,988,2,0,6,13,0,0,0,2,0,0,0,8,0,2,138,63,46,2.0
+385,647468,Robin,Wendin Thomasson,Wendin Thomasson,,30,670,GAIS,GAIS,2,DEF,a,,1054,1,2,2,15,0,0,0,4,0,0,3,3,0,16,109,49,54,0.3
+386,446356,August,Wängberg,Wängberg,,30,670,GAIS,GAIS,2,DEF,a,,1976,0,2,8,19,0,0,0,2,0,0,3,18,0,16,233,97,52,13.2
+387,479749,Oskar,Ågren,Ågren,,30,670,GAIS,GAIS,2,DEF,a,,1948,0,0,8,23,0,0,0,4,1,0,0,18,0,5,268,83,55,2.2
+388,548963,Robin,Frej,Frej,,30,670,GAIS,GAIS,2,DEF,a,,1875,1,2,5,26,0,0,0,3,0,0,2,20,0,11,263,90,51,3.8
+389,437691,Matteo,de Brienne,de Brienne,,30,670,GAIS,GAIS,2,DEF,a,,1960,0,2,9,18,0,0,0,3,0,0,6,21,0,23,292,111,54,4.7
+390,591975,Anes,Cardaklija,Cardaklija,,30,670,GAIS,GAIS,2,DEF,a,,988,2,0,6,13,0,0,0,2,0,0,0,8,0,2,138,63,46,1.9
 391,644545,Filip,Beckman,Beckman,,30,670,GAIS,GAIS,2,DEF,a,,1482,0,0,8,11,1,0,0,4,0,0,0,12,0,5,190,74,47,0.9
-392,570835,Gustav,Lundgren,Lundgren,,30,670,GAIS,GAIS,3,MID,a,,94,3,0,0,1,0,0,0,0,0,0,1,0,2,5,9,23,97,3.8
-393,687441,Rasmus,Niklasson Petrovic,Niklasson Petrovic,,30,670,GAIS,GAIS,3,MID,a,,2149,4,4,10,24,0,0,0,1,0,0,9,0,3,30,121,105,73,2.9
-394,570319,Max,Andersson,Andersson,,30,670,GAIS,GAIS,3,MID,a,,1463,5,1,11,13,0,0,0,1,0,0,5,0,1,18,72,86,59,0.3
+392,570835,Gustav,Lundgren,Lundgren,,30,670,GAIS,GAIS,3,MID,a,,139,3,0,0,2,0,0,0,0,0,0,1,0,2,5,12,24,97,4.1
+393,687441,Rasmus,Niklasson Petrovic,Niklasson Petrovic,,30,670,GAIS,GAIS,3,MID,a,,2236,4,4,10,25,0,0,0,1,0,0,10,0,3,32,130,108,73,2.8
+394,570319,Max,Andersson,Andersson,,30,670,GAIS,GAIS,3,MID,a,,1508,5,1,11,13,0,0,0,1,0,0,5,0,1,18,73,87,59,0.3
 395,470084,Kevin,Holmén,Holmén,,30,670,GAIS,GAIS,3,MID,i,Skadad.,90,0,0,0,1,0,0,0,1,0,0,1,1,0,2,13,3,56,1.0
 396,692517,Blessing,Dankwah,Blessing,,30,670,GAIS,GAIS,3,MID,a,,122,0,0,1,1,0,0,0,0,0,0,0,0,0,1,7,6,52,0.0
-397,570546,Henry,Sletsjøe,Sletsjøe,,30,670,GAIS,GAIS,3,MID,a,,1364,2,0,5,15,0,0,0,6,0,0,4,4,0,15,138,50,52,0.1
+397,570546,Henry,Sletsjøe,Sletsjøe,,30,670,GAIS,GAIS,3,MID,a,,1454,2,0,5,16,0,0,0,7,0,0,4,6,0,15,156,53,52,0.1
 398,549415,Róbert,Frosti Thorkelsson,Frosti Thorkelsson,,30,670,GAIS,GAIS,3,MID,i,Knäskadad.,1577,4,3,9,14,0,0,0,1,0,0,16,4,2,40,121,95,55,3.2
 399,531722,Joackim,Fagerjord,Fagerjord,,30,670,GAIS,GAIS,3,MID,a,,1738,3,1,11,20,0,0,0,7,0,0,9,13,1,26,225,88,47,2.4
 400,592037,Mohamed,Bawa,Bawa,,30,670,GAIS,GAIS,3,MID,a,,231,0,0,1,4,0,0,0,1,0,0,0,0,0,3,32,11,49,0.1
-401,484399,William,Milovanovic,Milovanovic,,30,670,GAIS,GAIS,3,MID,a,,1722,2,6,8,20,0,0,0,10,0,0,8,10,0,29,197,87,48,4.7
-402,85676,Jonas,Lindberg,Lindberg,,30,670,GAIS,GAIS,3,MID,a,,147,0,1,0,1,0,0,0,2,0,0,1,0,0,6,23,16,43,0.5
-403,531507,Samuel,Salter,Salter,,30,670,GAIS,GAIS,4,FWD,a,,1530,6,2,9,19,0,0,0,3,0,0,3,0,2,19,100,80,73,4.4
+401,484399,William,Milovanovic,Milovanovic,,30,670,GAIS,GAIS,3,MID,a,,1794,2,6,8,21,0,0,0,10,1,0,8,11,0,30,208,87,48,4.7
+402,85676,Jonas,Lindberg,Lindberg,,30,670,GAIS,GAIS,3,MID,a,,149,0,1,0,1,0,0,0,2,0,0,1,0,0,6,24,17,42,0.5
+403,531507,Samuel,Salter,Salter,,30,670,GAIS,GAIS,4,FWD,a,,1589,6,2,9,19,0,0,0,3,0,0,3,0,2,19,103,81,73,4.4
 404,568730,Shalom,Ekong,Ekong,,30,670,GAIS,GAIS,4,FWD,u,Utlånad till GIF Sundsvall.,156,1,0,0,2,0,0,0,1,0,0,0,0,0,0,9,13,57,1.0
 405,225994,Lucas,Hedlund,Hedlund,,30,670,GAIS,GAIS,4,FWD,a,,99,0,0,0,2,0,0,0,0,0,0,0,0,0,1,3,4,46,1.0
 406,687437,Daniel,Bengtsson,Bengtsson,,30,670,GAIS,GAIS,4,FWD,u,Utlånad till Utsiktens BK.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.7
@@ -415,103 +415,103 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 414,731886,Alexander,Berisson,Berisson,,16,2961,Degerfors IF,DEG,4,FWD,n,Utlånad till Karlslunds IF.,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,42,0.3
 415,716513,Antonio,Palac,Palac,,1,993,Malmö FF,MFF,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,0.0
 416,219727,Joel,Asoro,Asoro,,7,1406,Djurgården,DIF,3,MID,u,Har lämnat klubben.,232,2,0,0,1,0,0,0,2,0,0,0,0,0,3,11,21,72,0.5
-417,673009,Momoh,Kamara,Kamara,,5,375,IF Elfsborg,IFE,3,MID,a,,1647,6,5,6,23,0,0,0,2,0,0,11,4,3,33,143,109,63,4.5
+417,673009,Momoh,Kamara,Kamara,,5,375,IF Elfsborg,IFE,3,MID,a,,1737,6,5,6,24,0,0,0,2,0,0,11,4,3,34,148,111,63,4.3
 418,687934,Oscar,Sjöstrand,Sjöstrand,,1,993,Malmö FF,MFF,3,MID,i,Skadad.,738,1,4,3,16,0,0,0,1,0,0,0,0,1,3,44,40,78,1.0
-419,719115,Sixten,Gustafsson,Gustafsson,,12,195,AIK,AIK,4,FWD,a,,668,5,1,1,16,0,0,0,2,0,0,1,0,1,8,42,52,51,2.0
+419,719115,Sixten,Gustafsson,Gustafsson,,12,195,AIK,AIK,4,FWD,a,,733,5,1,1,20,0,0,0,2,0,0,1,0,1,9,45,54,51,1.9
 420,551067,William,Nieroth Lundgren,Nieroth Lundgren,,1,993,Malmö FF,MFF,1,GK,a,,90,0,0,0,4,0,0,0,0,0,8,0,0,0,0,12,3,47,0.0
 421,705036,Ibrahim,Adewale,Adewale,,14,2360,Mjällby AIF,MAIF,3,MID,u,Utlånad till Norrby IF.,6,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,55,0.0
-422,720722,Teo,Helge,Helge,,14,2360,Mjällby AIF,MAIF,3,MID,a,,134,0,0,1,1,0,0,0,1,0,0,1,0,0,2,13,6,45,0.0
+422,720722,Teo,Helge,Helge,,14,2360,Mjällby AIF,MAIF,3,MID,a,,163,0,0,1,1,0,0,0,1,0,0,1,0,0,2,15,7,45,0.0
 423,713210,Atle,Wahlund,Wahlund,,21,2352,BP,BP,3,MID,a,,65,0,0,0,0,0,0,0,1,0,0,0,0,0,1,6,1,45,0.0
 424,649819,Rasmus,Bergvall,Bergvall,,21,2352,BP,BP,2,DEF,a,,146,0,0,0,2,0,0,0,1,0,0,0,0,0,1,17,6,45,0.0
-425,698950,Malte,Pålsson,Pålsson,,1,993,Malmö FF,MFF,2,DEF,a,,1012,0,0,4,12,0,0,0,1,1,0,0,7,0,2,134,42,50,0.2
-426,673548,Anton,Höög,Höög,,1,993,Malmö FF,MFF,3,MID,a,,950,1,1,3,14,0,0,0,1,0,0,5,3,0,14,73,42,48,0.1
+425,698950,Malte,Pålsson,Pålsson,,1,993,Malmö FF,MFF,2,DEF,a,,1102,0,0,4,13,0,0,0,1,1,0,0,8,0,2,145,45,50,0.7
+426,673548,Anton,Höög,Höög,,1,993,Malmö FF,MFF,3,MID,a,,967,1,1,3,14,0,0,0,1,0,0,5,3,0,15,76,43,48,0.1
 427,693501,Musab,Mohamud,Mohamud,,29,6211,Västerås SK,VSK,3,MID,a,,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,4,45,0.0
-428,641049,Bamir,Sadiku,Sadiku,,6,1959,BK Häcken,BKH,4,FWD,a,,27,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,7,59,0.0
+428,641049,Bamir,Sadiku,Sadiku,,6,1959,BK Häcken,BKH,4,FWD,a,,39,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,8,59,0.0
 429,638770,Rasmus,Nåfors Dahlin,Nåfors Dahlin,,4,244,IFK Göteborg,GBG,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 430,654580,Elliot,Eld,Eld,,3,3056,IK Sirius,IKS,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
-431,614385,Jesper,Uneken,Uneken,,3,3056,IK Sirius,IKS,4,FWD,a,,416,1,1,3,1,0,0,0,1,0,0,2,0,1,7,18,22,76,0.6
-432,538709,Diego,García,Diego García,Diego García,1,993,Malmö FF,MFF,4,FWD,a,,649,4,0,4,6,0,0,0,2,0,0,1,0,2,5,28,42,73,1.5
+431,614385,Jesper,Uneken,Uneken,,3,3056,IK Sirius,IKS,4,FWD,a,,505,1,1,4,1,0,0,0,1,0,0,2,1,1,7,28,25,76,0.9
+432,538709,Diego,García,Diego García,Diego García,1,993,Malmö FF,MFF,4,FWD,a,,712,5,0,4,7,0,0,0,2,0,0,1,0,2,6,30,49,73,2.0
 433,742627,Angelo,Agbejoye,Agbejoye,,7,1406,Djurgården,DIF,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65,0.0
-434,111761,Marcus,Rohdén,Rohdén,,5,375,IF Elfsborg,IFE,3,MID,a,,172,0,0,0,6,0,0,0,0,0,0,0,0,0,2,14,6,53,0.0
+434,111761,Marcus,Rohdén,Rohdén,,5,375,IF Elfsborg,IFE,3,MID,a,,196,0,0,0,6,0,0,0,0,0,0,0,0,0,3,17,7,53,0.0
 435,657571,Gabríel,Gunnarsson,Gunnarsson,Gabríel Gunnarsson,5,375,IF Elfsborg,IFE,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0.0
 436,550601,Waylon,Renecke,Renecke,,2,1987,Hammarby,HAM,2,DEF,a,,193,1,0,2,0,0,0,0,0,0,0,0,1,1,0,23,27,56,0.1
-437,720730,Suwaibou,Kebbeh,Kebbeh,,2,1987,Hammarby,HAM,4,FWD,a,,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,8,60,0.0
+437,720730,Suwaibou,Kebbeh,Kebbeh,,2,1987,Hammarby,HAM,4,FWD,a,,59,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,9,60,0.0
 438,572929,Simen,Hestnes,Hestnes,,6,1959,BK Häcken,BKH,3,MID,a,,576,0,0,3,7,0,0,0,1,0,0,0,0,0,2,54,20,55,0.0
 439,732640,Bonaventure,Lendambi,Lendambi,,29,6211,Västerås SK,VSK,4,FWD,a,,582,2,0,3,8,0,0,0,5,0,0,0,0,2,5,42,27,54,0.2
 440,647781,Daryl,Nana,Tschoumy-Nana,,7,1406,Djurgården,DIF,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0.0
-441,204165,Adam,Andersson,A. Andersson,,25,417,Örgryte IS,ÖIS,2,DEF,a,,985,1,4,1,22,0,0,0,2,0,0,8,2,0,19,99,48,46,0.3
-442,548966,Wilmer,Odefalk,Odefalk,,21,2352,BP,BP,3,MID,a,,1094,3,2,4,21,0,0,0,2,0,0,6,6,0,18,111,61,50,0.5
+441,204165,Adam,Andersson,A. Andersson,,25,417,Örgryte IS,ÖIS,2,DEF,a,,1008,1,4,1,22,0,0,0,2,0,0,8,2,0,20,103,49,46,0.3
+442,548966,Wilmer,Odefalk,Odefalk,,21,2352,BP,BP,3,MID,a,,1184,3,3,4,22,0,0,0,2,0,0,7,6,0,21,117,67,50,0.4
 443,570333,Viktor,Bergh,Bergh,,7,1406,Djurgården,DIF,2,DEF,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 444,695892,Bidemi,Amole,Amole,,21,2352,BP,BP,3,MID,a,,154,0,0,0,3,0,0,0,0,0,0,0,0,0,3,11,8,50,0.0
 445,536488,Theo,Sander,Sander,,5,375,IF Elfsborg,IFE,1,GK,a,,360,0,0,0,9,0,0,0,0,0,9,0,0,0,0,30,7,45,0.2
 446,445893,Marius,Lode,Lode,,6,1959,BK Häcken,BKH,2,DEF,u,Har lämnat klubben.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 447,624082,Madiou,Keïta,Keïta,,29,6211,Västerås SK,VSK,2,DEF,a,,396,0,0,4,9,0,0,0,1,0,0,0,4,0,2,59,27,45,0.1
-448,612742,Mohamed,Derbali,Derbali,Mohamed Derbali,21,2352,BP,BP,3,MID,a,,302,0,0,1,7,0,0,0,1,0,0,0,1,0,0,37,11,45,0.0
-449,466321,Alexander,Jensen,Jensen,,5,375,IF Elfsborg,IFE,2,DEF,a,,1375,0,5,6,19,0,0,0,1,0,0,7,6,0,25,137,75,61,2.5
+448,612742,Mohamed,Derbali,Derbali,Mohamed Derbali,21,2352,BP,BP,3,MID,a,,376,0,0,1,8,0,0,0,1,0,0,0,2,0,1,48,14,45,0.0
+449,466321,Alexander,Jensen,Jensen,,5,375,IF Elfsborg,IFE,2,DEF,a,,1465,0,5,6,20,0,0,0,1,0,0,7,7,0,26,150,78,61,2.6
 450,742914,Fabian,Björklund,Björklund,,10,2594,Kalmar FF,KFF,2,DEF,a,,152,0,0,0,4,0,0,0,0,0,0,0,1,0,0,22,4,45,0.0
 451,570529,Alexander,Almqvist,Almqvist,,10,2594,Kalmar FF,KFF,2,DEF,a,,508,0,0,1,11,0,0,0,1,0,0,0,1,0,0,60,15,44,0.0
 452,661268,Issaka,Seidu,Seidu,,4,244,IFK Göteborg,GBG,2,DEF,a,,183,0,0,0,5,0,0,0,0,0,0,0,0,0,3,13,7,53,0.0
 453,533454,Adam,Vikman,Wikman,,3,3056,IK Sirius,IKS,3,MID,a,,76,0,0,0,1,0,0,0,0,0,0,0,0,0,1,10,5,45,0.0
-454,469124,Ali,Youssef,Youssef,,14,2360,Mjällby AIF,MAIF,4,FWD,a,,660,1,0,1,10,0,0,0,1,0,0,0,0,0,4,32,23,61,0.1
-455,509203,Martin,Agnarsson,Agnarsson,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,321,0,0,0,6,0,0,0,1,0,0,1,0,0,3,26,8,57,0.0
-456,570286,Robin,Dzabic,Dzabic,,16,2961,Degerfors IF,DEG,3,MID,a,,796,0,1,2,12,0,0,0,3,0,0,5,1,0,15,72,31,52,0.0
-457,717233,Oliver,Månsson,Månsson,,4,244,IFK Göteborg,GBG,3,MID,a,,1376,0,4,6,16,0,0,0,2,0,0,7,11,0,20,174,66,45,0.6
-458,179618,Hervé,Matthys,Matthys,,12,195,AIK,AIK,2,DEF,a,,1134,0,0,3,23,0,0,0,1,0,0,0,14,0,1,167,43,48,1.1
-459,106325,Hjörtur,Hermannsson,Hermannsson,,4,244,IFK Göteborg,GBG,2,DEF,a,,1193,1,0,4,16,0,0,0,4,0,0,1,10,1,4,146,53,50,0.3
-460,114226,Sam,Larsson,Larsson,,4,244,IFK Göteborg,GBG,4,FWD,i,Skadad.,1128,8,3,4,15,0,0,1,1,0,0,9,2,1,29,91,85,86,6.6
-461,667169,Nikolai,Skuseth,Skuseth,,16,2961,Degerfors IF,DEG,2,DEF,a,,1530,0,1,3,29,0,0,0,0,0,0,1,18,0,4,209,56,45,0.1
-462,694259,Simon,Jørgensen,Jørgensen,,30,670,GAIS,GAIS,3,MID,a,,408,0,1,1,6,0,0,0,1,0,0,3,0,0,10,28,23,52,0.0
+454,469124,Ali,Youssef,Youssef,,14,2360,Mjällby AIF,MAIF,4,FWD,a,,750,2,0,1,12,0,0,0,1,0,0,0,0,0,4,37,30,61,0.1
+455,509203,Martin,Agnarsson,Agnarsson,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,350,0,0,0,6,0,0,0,1,0,0,1,0,0,3,28,9,57,0.0
+456,570286,Robin,Dzabic,Dzabic,,16,2961,Degerfors IF,DEG,3,MID,a,,886,0,1,2,14,0,0,0,3,0,0,5,2,0,16,82,34,52,0.0
+457,717233,Oliver,Månsson,Månsson,,4,244,IFK Göteborg,GBG,3,MID,a,,1466,0,4,6,17,0,0,0,2,0,0,8,13,0,23,191,71,45,0.7
+458,179618,Hervé,Matthys,Matthys,,12,195,AIK,AIK,2,DEF,a,,1224,0,0,3,28,0,0,0,2,0,0,0,15,0,1,178,43,48,1.1
+459,106325,Hjörtur,Hermannsson,Hermannsson,,4,244,IFK Göteborg,GBG,2,DEF,a,,1283,1,0,4,17,0,0,0,4,0,0,1,11,1,4,158,56,50,0.3
+460,114226,Sam,Larsson,Larsson,,4,244,IFK Göteborg,GBG,4,FWD,i,Skadad.,1158,8,3,4,16,0,0,1,1,0,0,9,2,1,29,92,86,86,5.5
+461,667169,Nikolai,Skuseth,Skuseth,,16,2961,Degerfors IF,DEG,2,DEF,a,,1620,0,1,3,31,0,0,0,0,0,0,1,19,0,5,220,58,45,0.1
+462,694259,Simon,Jørgensen,Jørgensen,,30,670,GAIS,GAIS,3,MID,a,,410,0,1,1,6,0,0,0,1,0,0,3,0,0,10,28,24,51,0.0
 463,490971,Warren,Kamanzi,Kamanzi,,1,993,Malmö FF,MFF,2,DEF,i,Skadad.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65,0.0
 464,710994,Christos,Almyras,Almyras,,7,1406,Djurgården,DIF,3,MID,a,,388,1,0,1,3,0,0,0,1,1,0,1,1,1,3,56,21,54,0.0
 465,570394,Harun,Ibrahim,Ibrahim,,6,1959,BK Häcken,BKH,3,MID,a,,276,0,0,0,4,0,0,0,1,0,0,1,1,0,6,43,11,50,0.0
 466,242697,Ian,Hoffmann,Hoffmann,,14,2360,Mjällby AIF,MAIF,2,DEF,a,,269,0,0,0,10,0,0,0,2,0,0,0,0,0,3,21,3,60,0.0
-467,743241,Isaac,Assibu,Assibu,,1,993,Malmö FF,MFF,3,MID,a,,161,0,0,0,3,0,0,0,0,0,0,0,0,0,2,17,8,54,0.0
+467,743241,Isaac,Assibu,Assibu,,1,993,Malmö FF,MFF,3,MID,a,,178,0,0,0,3,0,0,0,0,0,0,0,0,0,2,21,9,54,0.0
 468,612922,August,Ljungberg,Ljungberg,,3,3056,IK Sirius,IKS,3,MID,a,,154,1,1,0,7,0,0,0,0,0,0,0,0,0,2,8,14,54,0.0
 469,588767,Amin,Boudri,Boudri,,2,1987,Hammarby,HAM,3,MID,i,Skadad. Missar resten av säsongen.,372,0,2,3,3,0,0,0,1,0,0,3,2,0,10,35,24,91,0.2
-470,584350,Linus,Carlstrand,Carlstrand,,12,195,AIK,AIK,4,FWD,a,,845,5,1,1,16,0,0,0,2,0,0,5,0,1,15,32,53,68,6.7
+470,584350,Linus,Carlstrand,Carlstrand,,12,195,AIK,AIK,4,FWD,a,,869,5,1,1,17,0,0,0,2,0,0,5,0,1,15,36,54,67,6.4
 471,245772,Lukas,Jonsson,Jonsson,,7,1406,Djurgården,DIF,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0.0
 472,229458,Diogo,Tomas,Tomas,,12,195,AIK,AIK,2,DEF,a,,408,1,0,0,8,0,0,0,1,0,0,0,1,0,1,40,13,52,0.0
-473,748212,Karim,Boutera,Boutera,,16,2961,Degerfors IF,DEG,4,FWD,a,,413,0,0,1,10,0,0,0,3,0,0,0,0,0,3,27,11,55,0.0
-474,486359,Sander,Ringberg,Ringberg,,7,1406,Djurgården,DIF,3,MID,a,,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,68,0.0
+473,748212,Karim,Boutera,Boutera,,16,2961,Degerfors IF,DEG,4,FWD,a,,433,0,0,1,12,0,0,0,4,0,0,0,0,0,3,28,11,55,0.0
+474,486359,Sander,Ringberg,Ringberg,,7,1406,Djurgården,DIF,3,MID,a,,53,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,68,0.1
 475,658073,Ossian,Nordvall,Nordvall,,5,375,IF Elfsborg,IFE,3,MID,a,,320,0,0,1,8,0,0,0,0,0,0,0,1,0,1,33,15,45,0.0
 476,541743,Markus,Haaland,Haaland,,6,1959,BK Häcken,BKH,3,MID,a,,64,0,0,0,0,0,0,0,0,0,0,0,0,0,1,5,5,65,0.0
 477,524029,Noah Leon,Shamoun,Shamoun,Noah Shamoun,10,2594,Kalmar FF,KFF,3,MID,a,,202,0,0,1,3,0,0,0,0,0,0,1,0,0,3,20,10,50,0.0
-478,574114,Jonathan,Esenga,Esenga,,5,375,IF Elfsborg,IFE,2,DEF,a,,21,0,0,0,0,0,0,0,2,0,0,0,0,0,0,8,4,55,0.0
+478,574114,Jonathan,Esenga,Esenga,,5,375,IF Elfsborg,IFE,2,DEF,a,,34,0,0,0,0,0,0,0,3,0,0,0,0,0,0,12,4,55,0.0
 479,678116,Villum,Dalsgaard,Dalsgaard,,14,2360,Mjällby AIF,MAIF,3,MID,i,Skadad.,41,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,2,58,0.0
 480,533579,Mads,Enggård,Enggård,,14,2360,Mjällby AIF,MAIF,3,MID,a,,497,0,0,1,8,0,0,0,1,0,0,1,3,0,8,61,18,45,0.0
 481,497896,Eskild,Dall,Dall,,10,2594,Kalmar FF,KFF,4,FWD,a,,242,0,0,1,6,0,0,0,0,0,0,0,0,0,0,15,9,50,0.0
-482,90440,Tom,Trybull,Trybull,,15,466,Halmstads BK,HBK,3,MID,a,,876,0,0,2,16,0,0,0,5,0,0,0,13,0,1,148,30,44,0.0
+482,90440,Tom,Trybull,Trybull,,15,466,Halmstads BK,HBK,3,MID,a,,966,0,0,2,17,0,0,0,5,0,0,1,15,0,3,166,35,44,0.0
 483,204903,Christos,Gravius,Gravius,,30,670,GAIS,GAIS,3,MID,a,,146,0,0,0,4,0,0,0,2,0,0,0,0,0,1,12,3,45,0.0
-484,446859,Ajdin,Zeljkovic,Zeljkovic,,15,466,Halmstads BK,HBK,4,FWD,a,,439,0,0,2,6,0,0,0,0,0,0,0,0,0,3,23,14,48,0.0
-485,166372,Stian,Gregersen,Gregersen,,1,993,Malmö FF,MFF,2,DEF,s,Avstängd GW30.,737,0,1,4,7,0,0,0,3,0,0,0,4,0,3,91,37,57,1.3
-486,560727,Peter,Amoran,Amoran,,29,6211,Västerås SK,VSK,2,DEF,a,,37,0,0,0,2,0,0,0,0,0,0,0,0,0,0,6,3,45,0.0
-487,537486,Zalán,Vancsa,Vancsa,,3,3056,IK Sirius,IKS,3,MID,a,,527,0,3,3,3,0,0,0,0,0,0,1,0,0,6,30,27,70,0.0
+484,446859,Ajdin,Zeljkovic,Zeljkovic,,15,466,Halmstads BK,HBK,4,FWD,a,,439,0,0,2,6,0,0,0,0,0,0,0,0,0,3,23,14,48,0.1
+485,166372,Stian,Gregersen,Gregersen,,1,993,Malmö FF,MFF,2,DEF,s,Avstängd GW30.,737,0,1,4,7,0,0,0,3,0,0,0,4,0,3,91,37,57,1.0
+486,560727,Peter,Amoran,Amoran,,29,6211,Västerås SK,VSK,2,DEF,a,,52,0,0,0,2,0,0,0,0,0,0,0,0,0,0,8,4,45,0.0
+487,537486,Zalán,Vancsa,Vancsa,,3,3056,IK Sirius,IKS,3,MID,a,,539,1,3,3,3,0,0,0,0,0,0,1,0,1,6,32,34,69,0.0
 488,721999,Casper,Risbjerg,Risbjerg,,29,6211,Västerås SK,VSK,4,FWD,a,,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,49,0.0
-489,570939,Alexander,Simmelhack,Simmelhack,,4,244,IFK Göteborg,GBG,4,FWD,a,,872,3,1,4,9,0,0,0,0,0,0,2,0,2,10,34,42,65,1.6
-490,473882,Jesper,Löfgren,Löfgren,,10,2594,Kalmar FF,KFF,2,DEF,a,,900,0,0,2,16,0,0,0,0,0,0,0,11,0,4,131,35,45,0.1
+489,570939,Alexander,Simmelhack,Simmelhack,,4,244,IFK Göteborg,GBG,4,FWD,a,,962,3,1,4,10,0,0,0,0,0,0,2,0,2,10,43,44,65,1.6
+490,473882,Jesper,Löfgren,Löfgren,,10,2594,Kalmar FF,KFF,2,DEF,a,,990,0,0,3,16,0,0,0,0,0,0,0,11,0,4,137,41,45,0.1
 491,715037,Ladji,Camara,Camara,,12,195,AIK,AIK,2,DEF,a,,49,0,1,0,1,0,0,0,1,0,0,0,0,0,1,5,3,39,0.1
 492,649822,Oskar,Pukelis,Pukelis,,12,195,AIK,AIK,2,DEF,a,,26,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,2,40,0.0
-493,509478,Mayckel,Lahdo,Lahdo,,1,993,Malmö FF,MFF,3,MID,a,,282,1,0,1,2,0,0,0,0,0,0,0,0,0,4,16,15,73,0.2
+493,509478,Mayckel,Lahdo,Lahdo,,1,993,Malmö FF,MFF,3,MID,a,,354,1,1,1,3,0,0,0,1,0,0,1,0,0,6,18,20,73,0.8
 494,697061,Alexander,Anderson,A. Andersson,,7,1406,Djurgården,DIF,3,MID,a,,63,0,1,0,0,0,0,0,0,0,0,0,0,0,1,9,6,55,0.0
 495,242865,Pavle,Vagic,Vagic,,21,2352,BP,BP,2,DEF,a,,213,0,0,0,7,0,0,0,0,0,0,0,0,0,1,24,5,42,0.0
 496,635638,Luka,Petrovic,Petrovic,,21,2352,BP,BP,4,FWD,a,,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,50,0.0
-497,622419,Sebastian,Hansen,Hansen,,14,2360,Mjällby AIF,MAIF,1,GK,a,,270,0,0,1,6,0,0,0,0,0,18,0,0,0,1,47,15,45,0.0
+497,622419,Sebastian,Hansen,Hansen,,14,2360,Mjällby AIF,MAIF,1,GK,a,,360,0,0,1,8,0,0,0,0,0,23,0,0,0,1,57,18,45,0.0
 498,588714,Mads,Agger,Agger,,6,1959,BK Häcken,BKH,3,MID,a,,138,0,0,0,0,0,0,0,0,0,0,1,0,0,4,11,8,64,0.0
 499,530319,David,Obou,Obou,,25,417,Örgryte IS,ÖIS,3,MID,a,,90,0,0,0,2,0,0,0,0,0,0,0,0,0,1,4,5,46,0.0
 500,586774,Tobias,Lauritsen,Lauritsen,,10,2594,Kalmar FF,KFF,3,MID,a,,220,0,0,0,7,0,0,0,0,0,0,1,0,0,3,21,8,49,0.0
-501,530688,Miska,Ylitolva,Ylitolva,,10,2594,Kalmar FF,KFF,2,DEF,a,,897,0,0,2,16,0,0,0,2,0,0,2,6,0,7,98,30,45,0.1
-502,249137,Sebastian,Hausner,Hausner,,12,195,AIK,AIK,2,DEF,a,,171,0,0,0,7,0,0,0,0,0,0,0,1,0,0,26,4,45,0.0
-503,570287,Viktor,Ekblom,Ekblom,,25,417,Örgryte IS,ÖIS,4,FWD,a,,265,3,0,0,3,0,0,0,1,0,0,1,0,1,2,16,25,49,0.5
+501,530688,Miska,Ylitolva,Ylitolva,,10,2594,Kalmar FF,KFF,2,DEF,a,,987,0,0,3,16,0,0,0,3,0,0,2,6,0,7,105,35,45,0.1
+502,249137,Sebastian,Hausner,Hausner,,12,195,AIK,AIK,2,DEF,a,,171,0,0,0,7,0,0,0,0,0,0,0,1,0,0,26,4,44,0.0
+503,570287,Viktor,Ekblom,Ekblom,,25,417,Örgryte IS,ÖIS,4,FWD,a,,346,4,0,1,3,0,0,0,2,0,0,1,0,1,3,21,31,49,0.5
 504,731891,Adam,Wihed,Wihed,,15,466,Halmstads BK,HBK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.3
 505,658064,Åke,Andersson,Andersson,,3,3056,IK Sirius,IKS,4,FWD,a,,244,0,0,1,3,0,0,0,0,0,0,0,0,0,0,12,7,55,0.0
-506,549428,Kasper,Paananen,Paananen,,10,2594,Kalmar FF,KFF,4,FWD,a,,230,0,0,1,5,0,0,0,0,0,0,0,0,0,2,22,8,59,0.0
-507,495190,Lucas,Assadi,Assadi,,12,195,AIK,AIK,3,MID,a,,652,0,3,1,18,0,0,0,0,0,0,3,0,0,13,30,31,63,0.4
-508,472840,Abdul,Abdulmalik,Abdulmalik,,7,1406,Djurgården,DIF,3,MID,a,,84,0,0,0,2,0,0,0,0,0,0,1,0,0,5,6,4,65,0.1
+506,549428,Kasper,Paananen,Paananen,,10,2594,Kalmar FF,KFF,4,FWD,a,,320,1,0,2,5,0,0,0,0,0,0,1,0,0,4,24,16,59,0.0
+507,495190,Lucas,Assadi,Assadi,,12,195,AIK,AIK,3,MID,a,,668,0,3,1,19,0,0,0,0,0,0,3,0,0,13,31,32,63,0.4
+508,472840,Abdul,Abdulmalik,Abdulmalik,,7,1406,Djurgården,DIF,3,MID,a,,101,0,0,0,2,0,0,0,0,0,0,1,0,0,5,10,5,65,0.1
 509,663366,Viggo,Elfstrom,Elfström,,5,375,IF Elfsborg,IFE,2,DEF,a,,6,0,0,0,1,1,0,0,0,0,0,0,0,0,0,3,1,45,0.0
 510,658072,Nikolaj,Staykov,Staykov,,12,195,AIK,AIK,3,MID,a,,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,45,0.0
 511,719368,Levi,Hansas,Hansas,,29,6211,Västerås SK,VSK,3,MID,a,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,45,0.0
 512,641877,Viggo,Jeppsson,Jeppsson,,1,993,Malmö FF,MFF,3,MID,a,,40,0,1,0,0,0,0,0,0,0,0,0,0,0,1,5,7,45,0.0
-513,700299,Emil,Fasth,Fasth,,4,244,IFK Göteborg,GBG,2,DEF,a,,181,0,0,1,3,0,0,0,0,0,0,0,3,0,0,29,11,45,0.0
+513,700299,Emil,Fasth,Fasth,,4,244,IFK Göteborg,GBG,2,DEF,a,,271,0,0,1,4,0,0,0,1,0,0,0,3,0,1,37,12,45,0.0
 514,717226,Alexander,Johansson,A. Johansson,,7,1406,Djurgården,DIF,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 515,750742,Philip,Pawlowski,Pawlowski,,6,1959,BK Häcken,BKH,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
-516,758585,Amara,Camara,Camara,,10,2594,Kalmar FF,KFF,4,FWD,a,,182,1,0,2,1,0,0,0,0,0,0,0,0,1,1,17,11,50,0.1
+516,758585,Amara,Camara,Camara,,10,2594,Kalmar FF,KFF,4,FWD,a,,201,1,0,2,1,0,0,0,0,0,0,0,0,1,1,20,12,50,0.1
