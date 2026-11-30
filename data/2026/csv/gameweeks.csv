@@ -28,4 +28,4 @@ id,name,deadline_time,average_entry_score,highest_score,finished,data_checked,is
 27,Round 27,2026-11-01T12:55:00Z,48,113,True,True,False,False,False
 28,Round 28,2026-11-06T17:55:00Z,43,104,True,True,False,False,False
 29,Round 29,2026-11-21T13:55:00Z,42,113,True,True,True,False,False
-30,Round 30,2026-11-29T13:55:00Z,34,108,False,False,False,True,False
+30,Round 30,2026-11-29T13:55:00Z,38,108,True,True,False,True,False
