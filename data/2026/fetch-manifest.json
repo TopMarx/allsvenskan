@@ -2,11 +2,11 @@
   "last_closed_gw": 30,
   "season": 2026,
   "current_gw": 30,
-  "fetch_type": "gw_closure",
+  "fetch_type": "none",
   "expected_count": 516,
   "fetched_count": 516,
   "failed_ids": [],
   "completed": true,
-  "last_run": "2026-11-30T10:44:31.449429+00:00",
-  "event_status": "event-status unavailable"
+  "last_run": "2026-12-01T02:30:50.980503+00:00",
+  "reason": "GW30 closure already recorded"
 }
